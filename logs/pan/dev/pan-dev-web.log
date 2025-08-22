@@ -1,0 +1,852 @@
+2025-08-22 10:27:54 [main] INFO  c.xx.pan.server.RPanServerLauncher - Starting RPanServerLauncher using Java 17.0.9 with PID 9900 (C:\Users\30627\Desktop\code\project\r-pan\target\classes started by 30627 in C:\Users\30627\Desktop\code\project\r-pan)
+2025-08-22 10:27:54 [main] DEBUG c.xx.pan.server.RPanServerLauncher - Running with Spring Boot v3.0.5, Spring v6.0.7
+2025-08-22 10:27:54 [main] INFO  c.xx.pan.server.RPanServerLauncher - No active profile set, falling back to 1 default profile: "default"
+2025-08-22 10:27:55 [main] INFO  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'webValidatorConfig' of type [com.xx.web.validator.WebValidatorConfig$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2025-08-22 10:27:55 [main] INFO  c.x.web.validator.WebValidatorConfig - The hibernate validator is loaded successfully!
+2025-08-22 10:27:55 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2025-08-22 10:27:55 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-22 10:27:55 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.7]
+2025-08-22 10:27:55 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-22 10:27:55 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1430 ms
+2025-08-22 10:27:56 [main] INFO  com.xx.swagger2.SwaggerConfig - SwaggerConfig is being initialized!
+2025-08-22 10:27:57 [main] INFO  c.b.m.e.s.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@32fe9d0a
+2025-08-22 10:27:57 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 11 endpoint(s) beneath base path '/actuator'
+2025-08-22 10:27:57 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-08-22 10:27:57 [main] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2025-08-22 10:27:57 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-08-22 10:27:57 [main] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2025-08-22 10:28:14 [main] INFO  c.xx.pan.server.RPanServerLauncher - Starting RPanServerLauncher using Java 17.0.9 with PID 19296 (C:\Users\30627\Desktop\code\project\r-pan\target\classes started by 30627 in C:\Users\30627\Desktop\code\project\r-pan)
+2025-08-22 10:28:14 [main] DEBUG c.xx.pan.server.RPanServerLauncher - Running with Spring Boot v3.0.5, Spring v6.0.7
+2025-08-22 10:28:14 [main] INFO  c.xx.pan.server.RPanServerLauncher - No active profile set, falling back to 1 default profile: "default"
+2025-08-22 10:28:15 [main] INFO  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'webValidatorConfig' of type [com.xx.web.validator.WebValidatorConfig$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2025-08-22 10:28:15 [main] INFO  c.x.web.validator.WebValidatorConfig - The hibernate validator is loaded successfully!
+2025-08-22 10:28:15 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8082 (http)
+2025-08-22 10:28:15 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-22 10:28:15 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.7]
+2025-08-22 10:28:15 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-22 10:28:15 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1161 ms
+2025-08-22 10:28:16 [main] INFO  com.xx.swagger2.SwaggerConfig - SwaggerConfig is being initialized!
+2025-08-22 10:28:16 [main] INFO  c.b.m.e.s.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@64da2a7
+2025-08-22 10:28:17 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 11 endpoint(s) beneath base path '/actuator'
+2025-08-22 10:28:17 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-22 10:28:17 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-22 10:28:17 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-08-22 10:28:17 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8082 (http) with context path ''
+2025-08-22 10:28:17 [main] INFO  c.xx.pan.server.RPanServerLauncher - Started RPanServerLauncher in 3.224 seconds (process running for 3.699)
+2025-08-22 10:28:17 [main] INFO  c.x.p.s.c.listenner.StartedListener - r-pan-server服务启动:http://127.0.0.1:8082
+2025-08-22 10:28:17 [main] INFO  c.x.p.s.c.listenner.StartedListener - r-pan-server docs:http://127.0.0.1:8082/swagger
+2025-08-22 10:28:19 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:28:19 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:28:19
+2025-08-22 10:28:19 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestUri: /swagger
+2025-08-22 10:28:19 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:28:19 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:28:19 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:28:19 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=navigate, sec-fetch-site=none, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, sec-fetch-user=?1, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, upgrade-insecure-requests=1, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=document}
+2025-08-22 10:28:19 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:28:19 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - status: 302
+2025-08-22 10:28:19 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=null}
+2025-08-22 10:28:19 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:28:19 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.100
+2025-08-22 10:28:19 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:28:19 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:28:19 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:28:19
+2025-08-22 10:28:19 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestUri: /swagger-ui/index.html
+2025-08-22 10:28:19 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:28:19 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:28:19 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:28:19 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=navigate, sec-fetch-site=none, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, sec-fetch-user=?1, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, upgrade-insecure-requests=1, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=document}
+2025-08-22 10:28:19 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:28:19 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:28:19 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=text/html}
+2025-08-22 10:28:19 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:28:19 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.006
+2025-08-22 10:28:19 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:28:19 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:28:19 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:28:19 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:28:19
+2025-08-22 10:28:19 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:28:19
+2025-08-22 10:28:19 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - requestUri: /swagger-ui/index.css
+2025-08-22 10:28:19 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:28:19 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:28:19 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:28:19 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/swagger-ui/index.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=text/css,*/*;q=0.1, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=style}
+2025-08-22 10:28:19 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:28:19 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - requestUri: /swagger-ui/swagger-ui.css
+2025-08-22 10:28:19 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:28:19 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=text/css}
+2025-08-22 10:28:19 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:28:19 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.006
+2025-08-22 10:28:19 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:28:19 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:28:19 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:28:19 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:28:19 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/swagger-ui/index.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=text/css,*/*;q=0.1, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=style}
+2025-08-22 10:28:19 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:28:19 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:28:19 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=text/css}
+2025-08-22 10:28:19 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:28:19 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.007
+2025-08-22 10:28:19 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:28:19 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:28:19 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:28:19
+2025-08-22 10:28:19 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - requestUri: /swagger-ui/swagger-ui-standalone-preset.js
+2025-08-22 10:28:19 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:28:19 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:28:19 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:28:19 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/swagger-ui/index.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=*/*, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=script}
+2025-08-22 10:28:19 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:28:19 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:28:19 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:28:19 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:28:19 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.011
+2025-08-22 10:28:19 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:28:19 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:28:19 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:28:19
+2025-08-22 10:28:19 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - requestUri: /swagger-ui/swagger-ui-bundle.js
+2025-08-22 10:28:19 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:28:19 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:28:19 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:28:19 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/swagger-ui/index.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=*/*, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=script}
+2025-08-22 10:28:19 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:28:19 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:28:19 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:28:19 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:28:19 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.016
+2025-08-22 10:28:19 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:28:19 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:28:19 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:28:19
+2025-08-22 10:28:19 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - requestUri: /swagger-ui/swagger-initializer.js
+2025-08-22 10:28:19 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:28:19 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:28:19 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:28:19 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/swagger-ui/index.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=*/*, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=script}
+2025-08-22 10:28:19 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:28:19 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:28:19 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:28:19 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:28:19 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.028
+2025-08-22 10:28:19 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:28:20 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:28:20 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:28:20
+2025-08-22 10:28:20 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - requestUri: /swagger-ui/favicon-32x32.png
+2025-08-22 10:28:20 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:28:20 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:28:20 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:28:20 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/swagger-ui/index.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=image}
+2025-08-22 10:28:20 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:28:20 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:28:20 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=image/png}
+2025-08-22 10:28:20 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:28:20 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.002
+2025-08-22 10:28:20 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:28:20 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:28:20 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:28:20
+2025-08-22 10:28:20 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - requestUri: /v3/api-docs/swagger-config
+2025-08-22 10:28:20 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:28:20 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:28:20 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:28:20 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=cors, referer=http://127.0.0.1:8082/swagger-ui/index.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=*/*, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=empty}
+2025-08-22 10:28:20 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:28:20 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:28:20 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/json}
+2025-08-22 10:28:20 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - responseData: {"configUrl":"/v3/api-docs/swagger-config","oauth2RedirectUrl":"http://127.0.0.1:8082/swagger-ui/oauth2-redirect.html","operationsSorter":"order","tagsSorter":"alpha","url":"/v3/api-docs","validatorUrl":""}
+2025-08-22 10:28:20 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.005
+2025-08-22 10:28:20 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:28:20 [http-nio-8082-exec-10] INFO  o.s.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 189 ms
+2025-08-22 10:28:21 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:28:21 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:28:21
+2025-08-22 10:28:21 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - requestUri: /v3/api-docs
+2025-08-22 10:28:21 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:28:21 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:28:21 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:28:21 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=cors, referer=http://127.0.0.1:8082/swagger-ui/index.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=application/json,*/*, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=empty}
+2025-08-22 10:28:21 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:28:21 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:28:21 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/json}
+2025-08-22 10:28:21 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - responseData: {"openapi":"3.0.1","info":{"title":"r-pan-server docs","description":"r-pan-server docs","termsOfService":"http://127.0.0.1:8082","license":{"name":"Apache 2.0","url":"unKnow"},"version":"1.0"},"servers":[{"url":"http://127.0.0.1:8082","description":"Generated server url"}],"tags":[{"name":"用户管理","description":"用户管理用hi","x-order":92}],"paths":{"/register":{"post":{"tags":["用户管理"],"summary":"注册","description":"测试测接口","operationId":"register","parameters":[{"name":"username","in":"query","description":"用户名称","required":true,"schema":{"pattern":"^[0-9A-Za-z]{6,16}$","type":"string","description":"用户名称"}},{"name":"password","in":"query","description":"密码","required":true,"schema":{"type":"string","description":"密码"}},{"name":"question","in":"query","description":"密保问题","required":true,"schema":{"type":"string","description":"密保问题"}},{"name":"answer","in":"query","description":"密码问题","required":true,"schema":{"type":"string","description":"密码问题"}}],"responses":{"200":{"description":"用户查询成功","content":{"*/*":{"schema":{"$ref":"#/components/schemas/R"}}}},"404":{"description":"用户不存在","content":{"*/*":{"schema":{"$ref":"#/components/schemas/R"}}}},"500":{"description":"服务器内部错误","content":{"*/*":{"schema":{"$ref":"#/components/schemas/R"}}}}}}},"/test":{"get":{"tags":["用户管理"],"operationId":"test","responses":{"200":{"description":"OK"}}}},"/testExcelExport":{"get":{"tags":["用户管理"],"operationId":"testExcelExport","parameters":[{"name":"users","in":"query","required":true,"schema":{"type":"array","items":{"$ref":"#/components/schemas/User"}}}],"responses":{"200":{"description":"OK"}}}},"x-abb":95},"components":{"schemas":{"R":{"type":"object","properties":{"code":{"type":"integer","format":"int32"},"message":{"type":"string"},"data":{"type":"object"}}},"User":{"type":"object","properties":{"name":{"type":"string"},"age":{"type":"integer","format":"int32"},"birthday":{"type":"string","format":"date-time"},"salary":{"type":"number","format":"double"},"isActive":{"type":"boolean"},"inMess":{"type":"string"}}}}},"x-test123":"333"}
+2025-08-22 10:28:21 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.206
+2025-08-22 10:28:21 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:28:27 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:28:27 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:28:27
+2025-08-22 10:28:27 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestUri: /doc.html
+2025-08-22 10:28:27 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:28:27 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:28:27 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:28:27 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=navigate, sec-fetch-site=none, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, sec-fetch-user=?1, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, upgrade-insecure-requests=1, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=document}
+2025-08-22 10:28:27 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:28:27 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - status: 404
+2025-08-22 10:28:27 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=null}
+2025-08-22 10:28:27 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:28:27 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.003
+2025-08-22 10:28:27 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:28:28 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:28:28 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:28:28
+2025-08-22 10:28:28 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestUri: /favicon.ico
+2025-08-22 10:28:28 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:28:28 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:28:28 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:28:28 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=image}
+2025-08-22 10:28:28 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:28:28 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - status: 404
+2025-08-22 10:28:28 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=null}
+2025-08-22 10:28:28 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:28:28 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.002
+2025-08-22 10:28:28 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:29:52 [main] INFO  c.xx.pan.server.RPanServerLauncher - Starting RPanServerLauncher using Java 17.0.9 with PID 11836 (C:\Users\30627\Desktop\code\project\r-pan\target\classes started by 30627 in C:\Users\30627\Desktop\code\project\r-pan)
+2025-08-22 10:29:52 [main] DEBUG c.xx.pan.server.RPanServerLauncher - Running with Spring Boot v3.0.5, Spring v6.0.7
+2025-08-22 10:29:52 [main] INFO  c.xx.pan.server.RPanServerLauncher - No active profile set, falling back to 1 default profile: "default"
+2025-08-22 10:29:53 [main] INFO  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'webValidatorConfig' of type [com.xx.web.validator.WebValidatorConfig$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2025-08-22 10:29:53 [main] INFO  c.x.web.validator.WebValidatorConfig - The hibernate validator is loaded successfully!
+2025-08-22 10:29:54 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8082 (http)
+2025-08-22 10:29:54 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-22 10:29:54 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.7]
+2025-08-22 10:29:54 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-22 10:29:54 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1189 ms
+2025-08-22 10:29:55 [main] INFO  com.xx.swagger2.SwaggerConfig - SwaggerConfig is being initialized!
+2025-08-22 10:29:55 [main] INFO  c.b.m.e.s.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@4c36250e
+2025-08-22 10:29:55 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 11 endpoint(s) beneath base path '/actuator'
+2025-08-22 10:29:55 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-22 10:29:55 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-22 10:29:55 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-08-22 10:29:55 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8082 (http) with context path ''
+2025-08-22 10:29:55 [main] INFO  c.xx.pan.server.RPanServerLauncher - Started RPanServerLauncher in 3.232 seconds (process running for 3.682)
+2025-08-22 10:29:55 [main] INFO  c.x.p.s.c.listenner.StartedListener - r-pan-server服务启动:http://127.0.0.1:8082
+2025-08-22 10:29:55 [main] INFO  c.x.p.s.c.listenner.StartedListener - r-pan-server docs:http://127.0.0.1:8082/swagger
+2025-08-22 10:30:01 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:30:01 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:30:01
+2025-08-22 10:30:01 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestUri: /doc.html
+2025-08-22 10:30:01 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:30:01 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:30:01 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:30:01 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=navigate, sec-fetch-site=none, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, sec-fetch-user=?1, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, upgrade-insecure-requests=1, connection=keep-alive, cache-control=max-age=0, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=document}
+2025-08-22 10:30:01 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:30:01 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - status: 404
+2025-08-22 10:30:01 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=null}
+2025-08-22 10:30:01 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:30:01 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.058
+2025-08-22 10:30:01 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:31:12 [main] INFO  c.xx.pan.server.RPanServerLauncher - Starting RPanServerLauncher using Java 17.0.9 with PID 2028 (C:\Users\30627\Desktop\code\project\r-pan\target\classes started by 30627 in C:\Users\30627\Desktop\code\project\r-pan)
+2025-08-22 10:31:12 [main] DEBUG c.xx.pan.server.RPanServerLauncher - Running with Spring Boot v3.0.5, Spring v6.0.7
+2025-08-22 10:31:12 [main] INFO  c.xx.pan.server.RPanServerLauncher - No active profile set, falling back to 1 default profile: "default"
+2025-08-22 10:31:13 [main] INFO  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'webValidatorConfig' of type [com.xx.web.validator.WebValidatorConfig$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2025-08-22 10:31:13 [main] INFO  c.x.web.validator.WebValidatorConfig - The hibernate validator is loaded successfully!
+2025-08-22 10:31:14 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8082 (http)
+2025-08-22 10:31:14 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-22 10:31:14 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.7]
+2025-08-22 10:31:14 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-22 10:31:14 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1154 ms
+2025-08-22 10:31:15 [main] INFO  com.xx.swagger2.SwaggerConfig - SwaggerConfig is being initialized!
+2025-08-22 10:31:15 [main] INFO  c.b.m.e.s.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@4c36250e
+2025-08-22 10:31:15 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 11 endpoint(s) beneath base path '/actuator'
+2025-08-22 10:31:15 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-22 10:31:15 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-22 10:31:15 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-08-22 10:31:15 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8082 (http) with context path ''
+2025-08-22 10:31:15 [main] INFO  c.xx.pan.server.RPanServerLauncher - Started RPanServerLauncher in 3.303 seconds (process running for 4.025)
+2025-08-22 10:31:15 [main] INFO  c.x.p.s.c.listenner.StartedListener - r-pan-server服务启动:http://127.0.0.1:8082
+2025-08-22 10:31:15 [main] INFO  c.x.p.s.c.listenner.StartedListener - r-pan-server docs:http://127.0.0.1:8082/swagger
+2025-08-22 10:31:20 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:31:20 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:31:20
+2025-08-22 10:31:20 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestUri: /doc.html
+2025-08-22 10:31:20 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:31:20 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:31:20 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:31:20 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=navigate, sec-fetch-site=none, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, sec-fetch-user=?1, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, upgrade-insecure-requests=1, connection=keep-alive, cache-control=max-age=0, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=document}
+2025-08-22 10:31:20 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:31:20 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - status: 404
+2025-08-22 10:31:20 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=null}
+2025-08-22 10:31:20 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:31:20 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.057
+2025-08-22 10:31:20 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:31:53 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:31:53 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:31:53
+2025-08-22 10:31:53 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestUri: /doc.html
+2025-08-22 10:31:53 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:31:53 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 0:0:0:0:0:0:0:1
+2025-08-22 10:31:53 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:31:53 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=navigate, sec-fetch-site=none, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, sec-fetch-user=?1, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=localhost:8082, upgrade-insecure-requests=1, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=document}
+2025-08-22 10:31:53 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:31:53 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - status: 404
+2025-08-22 10:31:53 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=null}
+2025-08-22 10:31:53 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:31:53 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.003
+2025-08-22 10:31:53 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:31:53 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:31:53 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:31:53
+2025-08-22 10:31:53 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - requestUri: /favicon.ico
+2025-08-22 10:31:53 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:31:53 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 0:0:0:0:0:0:0:1
+2025-08-22 10:31:53 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:31:53 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://localhost:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=localhost:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=image}
+2025-08-22 10:31:53 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:31:53 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - status: 404
+2025-08-22 10:31:53 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=null}
+2025-08-22 10:31:53 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:31:53 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.002
+2025-08-22 10:31:53 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:34:51 [main] INFO  c.xx.pan.server.RPanServerLauncher - Starting RPanServerLauncher using Java 17.0.9 with PID 4668 (C:\Users\30627\Desktop\code\project\r-pan\target\classes started by 30627 in C:\Users\30627\Desktop\code\project\r-pan)
+2025-08-22 10:34:51 [main] DEBUG c.xx.pan.server.RPanServerLauncher - Running with Spring Boot v3.0.5, Spring v6.0.7
+2025-08-22 10:34:51 [main] INFO  c.xx.pan.server.RPanServerLauncher - No active profile set, falling back to 1 default profile: "default"
+2025-08-22 10:34:51 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.xx.pan.server.RPanServerLauncher]
+2025-08-22 10:34:52 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-08-22 10:34:52 [main] ERROR o.s.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.xx.pan.server.RPanServerLauncher]
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:178)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:398)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:283)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:344)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:115)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:747)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:565)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:732)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:434)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:310)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1304)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1293)
+	at com.xx.pan.server.RPanServerLauncher.main(RPanServerLauncher.java:23)
+Caused by: org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'swagger2ConfigProperties' for bean class [com.xx.swagger2.Swagger2ConfigProperties] conflicts with existing, non-compatible bean definition of same name and class [com.xx.pan.server.Swagger2ConfigProperties]
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.checkCandidate(ClassPathBeanDefinitionScanner.java:349)
+	at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.doScan(ClassPathBeanDefinitionScanner.java:287)
+	at org.springframework.context.annotation.ComponentScanAnnotationParser.parse(ComponentScanAnnotationParser.java:128)
+	at org.springframework.context.annotation.ConfigurationClassParser.doProcessConfigurationClass(ConfigurationClassParser.java:289)
+	at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:243)
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:196)
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:164)
+	... 13 common frames omitted
+2025-08-22 10:39:47 [main] INFO  c.x.pan.server.modules.user.UserTest - Starting UserTest using Java 17.0.9 with PID 21140 (started by 30627 in C:\Users\30627\Desktop\code\project\r-pan)
+2025-08-22 10:39:47 [main] DEBUG c.x.pan.server.modules.user.UserTest - Running with Spring Boot v3.0.5, Spring v6.0.7
+2025-08-22 10:39:47 [main] INFO  c.x.pan.server.modules.user.UserTest - The following 1 profile is active: "test"
+2025-08-22 10:39:49 [main] INFO  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'webValidatorConfig' of type [com.xx.web.validator.WebValidatorConfig$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2025-08-22 10:39:49 [main] INFO  c.x.web.validator.WebValidatorConfig - The hibernate validator is loaded successfully!
+2025-08-22 10:39:51 [main] INFO  com.xx.swagger2.SwaggerConfig - SwaggerConfig is being initialized!
+2025-08-22 10:39:51 [main] INFO  c.b.m.e.s.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.web.context.support.GenericWebApplicationContext@349d0836
+2025-08-22 10:39:52 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 11 endpoint(s) beneath base path '/actuator'
+2025-08-22 10:39:52 [main] INFO  c.x.pan.server.modules.user.UserTest - Started UserTest in 5.294 seconds (process running for 6.095)
+2025-08-22 10:39:52 [main] INFO  c.x.p.s.c.listenner.StartedListener - r-pan-server服务启动:http://127.0.0.1:8082
+2025-08-22 10:39:52 [main] INFO  c.x.p.s.c.listenner.StartedListener - r-pan-server docs:http://127.0.0.1:8082/swagger
+2025-08-22 10:39:53 [main] ERROR o.a.poi.ooxml.POIXMLDocumentPart - Skipped invalid entry /xl/sharedlinks.xml
+2025-08-22 10:39:54 [main] DEBUG c.x.p.s.m.f.m.R.selectCount - <==      Total: 1
+2025-08-22 10:39:54 [main] DEBUG c.x.p.s.m.u.m.R.testSlowSQl - <==      Total: 0
+2025-08-22 10:39:54 [main] INFO  c.x.pan.server.modules.user.UserTest - null
+2025-08-22 10:40:32 [main] INFO  c.xx.pan.server.RPanServerLauncher - Starting RPanServerLauncher using Java 17.0.9 with PID 18632 (C:\Users\30627\Desktop\code\project\r-pan\target\classes started by 30627 in C:\Users\30627\Desktop\code\project\r-pan)
+2025-08-22 10:40:32 [main] DEBUG c.xx.pan.server.RPanServerLauncher - Running with Spring Boot v3.0.5, Spring v6.0.7
+2025-08-22 10:40:32 [main] INFO  c.xx.pan.server.RPanServerLauncher - No active profile set, falling back to 1 default profile: "default"
+2025-08-22 10:40:33 [main] INFO  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'webValidatorConfig' of type [com.xx.web.validator.WebValidatorConfig$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2025-08-22 10:40:33 [main] INFO  c.x.web.validator.WebValidatorConfig - The hibernate validator is loaded successfully!
+2025-08-22 10:40:33 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8082 (http)
+2025-08-22 10:40:33 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-22 10:40:33 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.7]
+2025-08-22 10:40:33 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-22 10:40:33 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1188 ms
+2025-08-22 10:40:34 [main] INFO  com.xx.swagger2.SwaggerConfig - SwaggerConfig is being initialized!
+2025-08-22 10:40:34 [main] INFO  c.b.m.e.s.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@50687efb
+2025-08-22 10:40:34 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 11 endpoint(s) beneath base path '/actuator'
+2025-08-22 10:40:34 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-22 10:40:34 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-22 10:40:34 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-08-22 10:40:34 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8082 (http) with context path ''
+2025-08-22 10:40:34 [main] INFO  c.xx.pan.server.RPanServerLauncher - Started RPanServerLauncher in 3.272 seconds (process running for 3.714)
+2025-08-22 10:40:35 [main] INFO  c.x.p.s.c.listenner.StartedListener - r-pan-server服务启动:http://127.0.0.1:8082
+2025-08-22 10:40:35 [main] INFO  c.x.p.s.c.listenner.StartedListener - r-pan-server docs:http://127.0.0.1:8082/swagger
+2025-08-22 10:40:37 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:37 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:37
+2025-08-22 10:40:37 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestUri: /swagger
+2025-08-22 10:40:37 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:37 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:37 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:37 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=navigate, sec-fetch-site=none, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, sec-fetch-user=?1, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, upgrade-insecure-requests=1, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=document}
+2025-08-22 10:40:37 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:37 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - status: 302
+2025-08-22 10:40:37 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=null}
+2025-08-22 10:40:37 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:37 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.089
+2025-08-22 10:40:37 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:37 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:37 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:37
+2025-08-22 10:40:37 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestUri: /swagger-ui/swagger-initializer.js
+2025-08-22 10:40:37 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:37 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:37 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:37 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/swagger-ui/index.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=*/*, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=script}
+2025-08-22 10:40:37 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:37 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:37 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:40:37 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:37 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.019
+2025-08-22 10:40:37 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:38 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:38 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:38
+2025-08-22 10:40:38 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - requestUri: /v3/api-docs/swagger-config
+2025-08-22 10:40:38 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:38 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:38 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:38 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=cors, referer=http://127.0.0.1:8082/swagger-ui/index.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=*/*, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=empty}
+2025-08-22 10:40:38 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:38 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:38 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/json}
+2025-08-22 10:40:38 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - responseData: {"configUrl":"/v3/api-docs/swagger-config","oauth2RedirectUrl":"http://127.0.0.1:8082/swagger-ui/oauth2-redirect.html","operationsSorter":"order","tagsSorter":"alpha","url":"/v3/api-docs","validatorUrl":""}
+2025-08-22 10:40:38 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.005
+2025-08-22 10:40:38 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:38 [http-nio-8082-exec-4] INFO  o.s.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 185 ms
+2025-08-22 10:40:38 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:38 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:38
+2025-08-22 10:40:38 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - requestUri: /v3/api-docs
+2025-08-22 10:40:38 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:38 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:38 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:38 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=cors, referer=http://127.0.0.1:8082/swagger-ui/index.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=application/json,*/*, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=empty}
+2025-08-22 10:40:38 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:38 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:38 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/json}
+2025-08-22 10:40:38 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - responseData: {"openapi":"3.0.1","info":{"title":"r-pan-server docs","description":"r-pan-server docs","termsOfService":"http://127.0.0.1:8082","license":{"name":"Apache 2.0","url":"unKnow"},"version":"1.0"},"servers":[{"url":"http://127.0.0.1:8082","description":"Generated server url"}],"tags":[{"name":"用户管理","description":"用户管理用hi","x-order":92}],"paths":{"/register":{"post":{"tags":["用户管理"],"summary":"注册","description":"测试测接口","operationId":"register","requestBody":{"content":{"application/json":{"schema":{"$ref":"#/components/schemas/注册用户参数实体对象"}}},"required":true},"responses":{"200":{"description":"用户查询成功","content":{"*/*":{"schema":{"$ref":"#/components/schemas/R"}}}},"404":{"description":"用户不存在","content":{"*/*":{"schema":{"$ref":"#/components/schemas/R"}}}},"500":{"description":"服务器内部错误","content":{"*/*":{"schema":{"$ref":"#/components/schemas/R"}}}}}}},"/test":{"get":{"tags":["用户管理"],"operationId":"test","responses":{"200":{"description":"OK"}}}},"/testExcelExport":{"get":{"tags":["用户管理"],"operationId":"testExcelExport","parameters":[{"name":"users","in":"query","required":true,"schema":{"type":"array","items":{"$ref":"#/components/schemas/User"}}}],"responses":{"200":{"description":"OK"}}}},"x-abb":52},"components":{"schemas":{"注册用户参数实体对象":{"required":["answer","password","question","username"],"type":"object","properties":{"username":{"pattern":"^[0-9A-Za-z]{6,16}$","type":"string","description":"用户名称"},"password":{"type":"string","description":"密码"},"question":{"type":"string","description":"密保问题"},"answer":{"type":"string","description":"密码问题"}}},"R":{"type":"object","properties":{"code":{"type":"integer","format":"int32"},"message":{"type":"string"},"data":{"type":"object"}}},"User":{"type":"object","properties":{"name":{"type":"string"},"age":{"type":"integer","format":"int32"},"birthday":{"type":"string","format":"date-time"},"salary":{"type":"number","format":"double"},"isActive":{"type":"boolean"},"inMess":{"type":"string"}}}}},"x-openapi":{"x-setting":{"customCode":200,"language":"zh-CN","enableSwaggerModels":true,"swaggerModelName":"Swagger Models","enableReloadCacheParameter":false,"enableAfterScript":true,"enableDocumentManage":true,"enableVersion":false,"enableRequestCache":true,"enableFilterMultipartApis":false,"enableFilterMultipartApiMethodType":"POST","enableHost":false,"enableHostText":"","enableDynamicParameter":false,"enableDebug":true,"enableFooter":true,"enableFooterCustom":false,"enableSearch":true,"enableOpenApi":true,"enableHomeCustom":false,"enableGroup":true,"enableResponseCode":true},"x-markdownFiles":[]},"x-test123":"333"}
+2025-08-22 10:40:38 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.200
+2025-08-22 10:40:38 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - requestUri: /doc.html
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=navigate, sec-fetch-site=none, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, sec-fetch-user=?1, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, upgrade-insecure-requests=1, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=document}
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=text/html}
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.002
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/css/chunk-vendors.f24a310a.css
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=text/css,*/*;q=0.1, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=style}
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/css/app.8a48e86b.css
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=text/css}
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.003
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=text/css,*/*;q=0.1, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=style}
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=text/css}
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.004
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/js/app.b0c0d7df.js
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=*/*, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=script}
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.003
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/js/chunk-vendors.d51cf6f8.js
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=*/*, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=script}
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.011
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/css/chunk-d7d5f59c.a9ffbfcb.css
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/css/chunk-75464e7e.8fb93ba5.css
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, purpose=prefetch, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-purpose=prefetch, sec-fetch-dest=empty}
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, purpose=prefetch, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-purpose=prefetch, sec-fetch-dest=empty}
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=text/css}
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=text/css}
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.002
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/js/chunk-0d102d5a.b2bddffc.js
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.002
+2025-08-22 10:40:47 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/js/chunk-069eb437.355c4fb0.js
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, purpose=prefetch, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-purpose=prefetch, sec-fetch-dest=empty}
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, purpose=prefetch, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-purpose=prefetch, sec-fetch-dest=empty}
+2025-08-22 10:40:47 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:40:47 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.001
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.002
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/js/chunk-0fd67716.d57e2c41.js
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, purpose=prefetch, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-purpose=prefetch, sec-fetch-dest=empty}
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.002
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/js/chunk-2d0af44e.392afcd6.js
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/js/chunk-2d0bd799.eb48b7f1.js
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/js/chunk-260d712a.390177fe.js
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, purpose=prefetch, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-purpose=prefetch, sec-fetch-dest=empty}
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, purpose=prefetch, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-purpose=prefetch, sec-fetch-dest=empty}
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, purpose=prefetch, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-purpose=prefetch, sec-fetch-dest=empty}
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.001
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.006
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.001
+2025-08-22 10:40:47 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/js/chunk-2d0da532.591ad7fc.js
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, purpose=prefetch, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-purpose=prefetch, sec-fetch-dest=empty}
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/js/chunk-3b888a65.8737ce4f.js
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, purpose=prefetch, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-purpose=prefetch, sec-fetch-dest=empty}
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.002
+2025-08-22 10:40:47 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.002
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/js/chunk-3ec4aaa8.a79d19f8.js
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, purpose=prefetch, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-purpose=prefetch, sec-fetch-dest=empty}
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.003
+2025-08-22 10:40:47 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/js/chunk-589faee0.5bfd1708.js
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, purpose=prefetch, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-purpose=prefetch, sec-fetch-dest=empty}
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.002
+2025-08-22 10:40:47 [http-nio-8082-exec-10] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/js/chunk-735c675c.5b409314.js
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, purpose=prefetch, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-purpose=prefetch, sec-fetch-dest=empty}
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.004
+2025-08-22 10:40:47 [http-nio-8082-exec-9] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/js/chunk-75464e7e.b130271b.js
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, purpose=prefetch, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-purpose=prefetch, sec-fetch-dest=empty}
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.003
+2025-08-22 10:40:47 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/js/chunk-adb9e944.2c7f24fe.js
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, purpose=prefetch, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-purpose=prefetch, sec-fetch-dest=empty}
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.002
+2025-08-22 10:40:47 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:47
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - requestUri: /webjars/js/chunk-d7d5f59c.e61130f3.js
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=no-cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, purpose=prefetch, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-purpose=prefetch, sec-fetch-dest=empty}
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/javascript}
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.002
+2025-08-22 10:40:47 [http-nio-8082-exec-6] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:48 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:48 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:48
+2025-08-22 10:40:48 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - requestUri: /v3/api-docs/swagger-config
+2025-08-22 10:40:48 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:48 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:48 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:48 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=application/json, text/plain, */*, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=empty}
+2025-08-22 10:40:48 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:48 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:48 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/json}
+2025-08-22 10:40:48 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - responseData: {"configUrl":"/v3/api-docs/swagger-config","oauth2RedirectUrl":"http://127.0.0.1:8082/swagger-ui/oauth2-redirect.html","operationsSorter":"order","tagsSorter":"alpha","url":"/v3/api-docs","validatorUrl":""}
+2025-08-22 10:40:48 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.001
+2025-08-22 10:40:48 [http-nio-8082-exec-7] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:40:48 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:40:48 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:40:48
+2025-08-22 10:40:48 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - requestUri: /v3/api-docs
+2025-08-22 10:40:48 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:40:48 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:40:48 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:40:48 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, language=zh-CN, accept=application/json, text/plain, */*, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=empty}
+2025-08-22 10:40:48 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:40:48 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:40:48 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/json}
+2025-08-22 10:40:48 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - responseData: {"openapi":"3.0.1","info":{"title":"r-pan-server docs","description":"r-pan-server docs","termsOfService":"http://127.0.0.1:8082","license":{"name":"Apache 2.0","url":"unKnow"},"version":"1.0"},"servers":[{"url":"http://127.0.0.1:8082","description":"Generated server url"}],"tags":[{"name":"用户管理","description":"用户管理用hi","x-order":92}],"paths":{"/register":{"post":{"tags":["用户管理"],"summary":"注册","description":"测试测接口","operationId":"register","requestBody":{"content":{"application/json":{"schema":{"$ref":"#/components/schemas/注册用户参数实体对象"}}},"required":true},"responses":{"200":{"description":"用户查询成功","content":{"*/*":{"schema":{"$ref":"#/components/schemas/R"}}}},"404":{"description":"用户不存在","content":{"*/*":{"schema":{"$ref":"#/components/schemas/R"}}}},"500":{"description":"服务器内部错误","content":{"*/*":{"schema":{"$ref":"#/components/schemas/R"}}}}}}},"/test":{"get":{"tags":["用户管理"],"operationId":"test","responses":{"200":{"description":"OK"}}}},"/testExcelExport":{"get":{"tags":["用户管理"],"operationId":"testExcelExport","parameters":[{"name":"users","in":"query","required":true,"schema":{"type":"array","items":{"$ref":"#/components/schemas/User"}}}],"responses":{"200":{"description":"OK"}}}},"x-abb":52},"components":{"schemas":{"注册用户参数实体对象":{"required":["answer","password","question","username"],"type":"object","properties":{"username":{"pattern":"^[0-9A-Za-z]{6,16}$","type":"string","description":"用户名称"},"password":{"type":"string","description":"密码"},"question":{"type":"string","description":"密保问题"},"answer":{"type":"string","description":"密码问题"}}},"R":{"type":"object","properties":{"code":{"type":"integer","format":"int32"},"message":{"type":"string"},"data":{"type":"object"}}},"User":{"type":"object","properties":{"name":{"type":"string"},"age":{"type":"integer","format":"int32"},"birthday":{"type":"string","format":"date-time"},"salary":{"type":"number","format":"double"},"isActive":{"type":"boolean"},"inMess":{"type":"string"}}}}},"x-openapi":{"x-setting":{"customCode":200,"language":"zh-CN","enableSwaggerModels":true,"swaggerModelName":"Swagger Models","enableReloadCacheParameter":false,"enableAfterScript":true,"enableDocumentManage":true,"enableVersion":false,"enableRequestCache":true,"enableFilterMultipartApis":false,"enableFilterMultipartApiMethodType":"POST","enableHost":false,"enableHostText":"","enableDynamicParameter":false,"enableDebug":true,"enableFooter":true,"enableFooterCustom":false,"enableSearch":true,"enableOpenApi":true,"enableHomeCustom":false,"enableGroup":true,"enableResponseCode":true},"x-markdownFiles":[]},"x-test123":"333"}
+2025-08-22 10:40:48 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.002
+2025-08-22 10:40:48 [http-nio-8082-exec-8] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:42:09 [main] INFO  c.xx.pan.server.RPanServerLauncher - Starting RPanServerLauncher using Java 17.0.9 with PID 8104 (C:\Users\30627\Desktop\code\project\r-pan\target\classes started by 30627 in C:\Users\30627\Desktop\code\project\r-pan)
+2025-08-22 10:42:09 [main] DEBUG c.xx.pan.server.RPanServerLauncher - Running with Spring Boot v3.0.5, Spring v6.0.7
+2025-08-22 10:42:09 [main] INFO  c.xx.pan.server.RPanServerLauncher - No active profile set, falling back to 1 default profile: "default"
+2025-08-22 10:42:10 [main] INFO  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'webValidatorConfig' of type [com.xx.web.validator.WebValidatorConfig$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2025-08-22 10:42:10 [main] INFO  c.x.web.validator.WebValidatorConfig - The hibernate validator is loaded successfully!
+2025-08-22 10:42:10 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8082 (http)
+2025-08-22 10:42:10 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-22 10:42:10 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.7]
+2025-08-22 10:42:10 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-22 10:42:10 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1142 ms
+2025-08-22 10:42:11 [main] INFO  com.xx.swagger2.SwaggerConfig - SwaggerConfig is being initialized!
+2025-08-22 10:42:11 [main] INFO  c.b.m.e.s.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@50687efb
+2025-08-22 10:42:11 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 11 endpoint(s) beneath base path '/actuator'
+2025-08-22 10:42:11 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-22 10:42:11 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-22 10:42:11 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-08-22 10:42:11 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8082 (http) with context path ''
+2025-08-22 10:42:11 [main] INFO  c.xx.pan.server.RPanServerLauncher - Started RPanServerLauncher in 3.172 seconds (process running for 3.614)
+2025-08-22 10:42:11 [main] INFO  c.x.p.s.c.listenner.StartedListener - r-pan-server服务启动:http://127.0.0.1:8082
+2025-08-22 10:42:11 [main] INFO  c.x.p.s.c.listenner.StartedListener - r-pan-server docs:http://127.0.0.1:8082/swagger
+2025-08-22 10:42:18 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:42:18 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:42:18
+2025-08-22 10:42:18 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestUri: /v3/api-docs/swagger-config
+2025-08-22 10:42:18 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:42:18 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:42:18 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:42:18 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=application/json, text/plain, */*, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=empty}
+2025-08-22 10:42:18 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:42:18 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - status: 404
+2025-08-22 10:42:18 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=null}
+2025-08-22 10:42:18 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:42:18 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.059
+2025-08-22 10:42:18 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:42:25 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:42:25 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:42:25
+2025-08-22 10:42:25 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestUri: /v3/api-docs/swagger-config
+2025-08-22 10:42:25 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:42:25 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:42:25 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:42:25 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=application/json, text/plain, */*, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=empty}
+2025-08-22 10:42:25 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:42:25 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - status: 404
+2025-08-22 10:42:25 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=null}
+2025-08-22 10:42:25 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:42:25 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.002
+2025-08-22 10:42:25 [http-nio-8082-exec-2] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:42:39 [main] INFO  c.xx.pan.server.RPanServerLauncher - Starting RPanServerLauncher using Java 17.0.9 with PID 23296 (C:\Users\30627\Desktop\code\project\r-pan\target\classes started by 30627 in C:\Users\30627\Desktop\code\project\r-pan)
+2025-08-22 10:42:39 [main] DEBUG c.xx.pan.server.RPanServerLauncher - Running with Spring Boot v3.0.5, Spring v6.0.7
+2025-08-22 10:42:39 [main] INFO  c.xx.pan.server.RPanServerLauncher - No active profile set, falling back to 1 default profile: "default"
+2025-08-22 10:42:40 [main] INFO  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'webValidatorConfig' of type [com.xx.web.validator.WebValidatorConfig$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2025-08-22 10:42:40 [main] INFO  c.x.web.validator.WebValidatorConfig - The hibernate validator is loaded successfully!
+2025-08-22 10:42:40 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8082 (http)
+2025-08-22 10:42:40 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-22 10:42:40 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.7]
+2025-08-22 10:42:40 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-22 10:42:40 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1152 ms
+2025-08-22 10:42:41 [main] INFO  com.xx.swagger2.SwaggerConfig - SwaggerConfig is being initialized!
+2025-08-22 10:42:42 [main] INFO  c.b.m.e.s.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@142eef62
+2025-08-22 10:42:42 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 11 endpoint(s) beneath base path '/actuator'
+2025-08-22 10:42:42 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-22 10:42:42 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-22 10:42:42 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-08-22 10:42:42 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8082 (http) with context path ''
+2025-08-22 10:42:42 [main] INFO  c.xx.pan.server.RPanServerLauncher - Started RPanServerLauncher in 3.193 seconds (process running for 3.644)
+2025-08-22 10:42:42 [main] INFO  c.x.p.s.c.listenner.StartedListener - r-pan-server服务启动:http://127.0.0.1:8082
+2025-08-22 10:42:42 [main] INFO  c.x.p.s.c.listenner.StartedListener - r-pan-server docs:http://127.0.0.1:8082/swagger
+2025-08-22 10:42:50 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:42:50 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:42:50
+2025-08-22 10:42:50 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestUri: /v3/api-docs/swagger-config
+2025-08-22 10:42:50 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:42:50 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:42:50 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:42:50 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=application/json, text/plain, */*, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=empty}
+2025-08-22 10:42:50 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:42:50 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:42:50 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/json}
+2025-08-22 10:42:50 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseData: {"configUrl":"/v3/api-docs/swagger-config","oauth2RedirectUrl":"http://127.0.0.1:8082/swagger-ui/oauth2-redirect.html","operationsSorter":"order","tagsSorter":"alpha","url":"/v3/api-docs","validatorUrl":""}
+2025-08-22 10:42:50 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.082
+2025-08-22 10:42:50 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:42:51 [http-nio-8082-exec-1] INFO  o.s.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 188 ms
+2025-08-22 10:42:51 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:42:51 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:42:51
+2025-08-22 10:42:51 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestUri: /v3/api-docs
+2025-08-22 10:42:51 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:42:51 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:42:51 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:42:51 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, language=zh-CN, accept=application/json, text/plain, */*, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=empty}
+2025-08-22 10:42:51 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:42:51 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:42:51 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/json}
+2025-08-22 10:42:51 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - responseData: {"openapi":"3.0.1","info":{"title":"r-pan-server docs","description":"r-pan-server docs","termsOfService":"http://127.0.0.1:8082","license":{"name":"Apache 2.0","url":"unKnow"},"version":"1.0"},"servers":[{"url":"http://127.0.0.1:8082","description":"Generated server url"}],"tags":[{"name":"用户管理","description":"用户管理用hi","x-order":51}],"paths":{"/register":{"post":{"tags":["用户管理"],"summary":"注册","description":"测试测接口","operationId":"register","requestBody":{"content":{"application/json":{"schema":{"$ref":"#/components/schemas/注册用户参数实体对象"}}},"required":true},"responses":{"200":{"description":"用户查询成功","content":{"*/*":{"schema":{"$ref":"#/components/schemas/R"}}}},"404":{"description":"用户不存在","content":{"*/*":{"schema":{"$ref":"#/components/schemas/R"}}}},"500":{"description":"服务器内部错误","content":{"*/*":{"schema":{"$ref":"#/components/schemas/R"}}}}}}},"/test":{"get":{"tags":["用户管理"],"operationId":"test","responses":{"200":{"description":"OK"}}}},"/testExcelExport":{"get":{"tags":["用户管理"],"operationId":"testExcelExport","parameters":[{"name":"users","in":"query","required":true,"schema":{"type":"array","items":{"$ref":"#/components/schemas/User"}}}],"responses":{"200":{"description":"OK"}}}},"x-abb":6},"components":{"schemas":{"注册用户参数实体对象":{"required":["answer","password","question","username"],"type":"object","properties":{"username":{"pattern":"^[0-9A-Za-z]{6,16}$","type":"string","description":"用户名称"},"password":{"type":"string","description":"密码"},"question":{"type":"string","description":"密保问题"},"answer":{"type":"string","description":"密码问题"}}},"R":{"type":"object","properties":{"code":{"type":"integer","format":"int32"},"message":{"type":"string"},"data":{"type":"object"}}},"User":{"type":"object","properties":{"name":{"type":"string"},"age":{"type":"integer","format":"int32"},"birthday":{"type":"string","format":"date-time"},"salary":{"type":"number","format":"double"},"isActive":{"type":"boolean"},"inMess":{"type":"string"}}}}},"x-openapi":{"x-setting":{"customCode":200,"language":"zh-CN","enableSwaggerModels":true,"swaggerModelName":"Swagger Models","enableReloadCacheParameter":false,"enableAfterScript":true,"enableDocumentManage":true,"enableVersion":false,"enableRequestCache":true,"enableFilterMultipartApis":false,"enableFilterMultipartApiMethodType":"POST","enableHost":false,"enableHostText":"","enableDynamicParameter":false,"enableDebug":true,"enableFooter":true,"enableFooterCustom":false,"enableSearch":true,"enableOpenApi":true,"enableHomeCustom":false,"enableGroup":true,"enableResponseCode":true},"x-markdownFiles":[]},"x-test123":"333"}
+2025-08-22 10:42:51 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.205
+2025-08-22 10:42:51 [http-nio-8082-exec-1] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:47:58 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:47:58 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:47:58
+2025-08-22 10:47:58 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - requestUri: /doc.html
+2025-08-22 10:47:58 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:47:58 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:47:58 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:47:58 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=navigate, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, sec-fetch-user=?1, accept=text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7, if-modified-since=Thu, 21 Aug 2025 13:44:46 GMT, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, upgrade-insecure-requests=1, connection=keep-alive, cache-control=max-age=0, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=document}
+2025-08-22 10:47:58 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:47:58 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - status: 304
+2025-08-22 10:47:58 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=null}
+2025-08-22 10:47:58 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - responseData: Stream Body...
+2025-08-22 10:47:58 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.005
+2025-08-22 10:47:58 [http-nio-8082-exec-3] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:47:59 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:47:59 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:47:59
+2025-08-22 10:47:59 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - requestUri: /v3/api-docs/swagger-config
+2025-08-22 10:47:59 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:47:59 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:47:59 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:47:59 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, accept=application/json, text/plain, */*, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=empty}
+2025-08-22 10:47:59 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:47:59 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:47:59 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/json}
+2025-08-22 10:47:59 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - responseData: {"configUrl":"/v3/api-docs/swagger-config","oauth2RedirectUrl":"http://127.0.0.1:8082/swagger-ui/oauth2-redirect.html","operationsSorter":"order","tagsSorter":"alpha","url":"/v3/api-docs","validatorUrl":""}
+2025-08-22 10:47:59 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.001
+2025-08-22 10:47:59 [http-nio-8082-exec-4] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================
+2025-08-22 10:47:59 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL START====================
+2025-08-22 10:47:59 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - callTime: 2025-08-22T10:47:59
+2025-08-22 10:47:59 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - requestUri: /v3/api-docs
+2025-08-22 10:47:59 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - method: GET
+2025-08-22 10:47:59 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - remoteAddr: 127.0.0.1
+2025-08-22 10:47:59 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - ip: 127.0.0.1
+2025-08-22 10:47:59 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - requestHeaders: {sec-fetch-mode=cors, referer=http://127.0.0.1:8082/doc.html, sec-fetch-site=same-origin, accept-language=en-US,en;q=0.9,zh-CN;q=0.8,zh;q=0.7, language=zh-CN, accept=application/json, text/plain, */*, sec-ch-ua="Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139", sec-ch-ua-mobile=?0, sec-ch-ua-platform="Windows", host=127.0.0.1:8082, connection=keep-alive, accept-encoding=gzip, deflate, br, zstd, user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36, sec-fetch-dest=empty}
+2025-08-22 10:47:59 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - requestParams: {}
+2025-08-22 10:47:59 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - status: 200
+2025-08-22 10:47:59 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - responseHeaders: {contentType=application/json}
+2025-08-22 10:47:59 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - responseData: {"openapi":"3.0.1","info":{"title":"r-pan-server docs","description":"r-pan-server docs","termsOfService":"http://127.0.0.1:8082","license":{"name":"Apache 2.0","url":"unKnow"},"version":"1.0"},"servers":[{"url":"http://127.0.0.1:8082","description":"Generated server url"}],"tags":[{"name":"用户管理","description":"用户管理用hi","x-order":51}],"paths":{"/register":{"post":{"tags":["用户管理"],"summary":"注册","description":"测试测接口","operationId":"register","requestBody":{"content":{"application/json":{"schema":{"$ref":"#/components/schemas/注册用户参数实体对象"}}},"required":true},"responses":{"200":{"description":"用户查询成功","content":{"*/*":{"schema":{"$ref":"#/components/schemas/R"}}}},"404":{"description":"用户不存在","content":{"*/*":{"schema":{"$ref":"#/components/schemas/R"}}}},"500":{"description":"服务器内部错误","content":{"*/*":{"schema":{"$ref":"#/components/schemas/R"}}}}}}},"/test":{"get":{"tags":["用户管理"],"operationId":"test","responses":{"200":{"description":"OK"}}}},"/testExcelExport":{"get":{"tags":["用户管理"],"operationId":"testExcelExport","parameters":[{"name":"users","in":"query","required":true,"schema":{"type":"array","items":{"$ref":"#/components/schemas/User"}}}],"responses":{"200":{"description":"OK"}}}},"x-abb":6},"components":{"schemas":{"注册用户参数实体对象":{"required":["answer","password","question","username"],"type":"object","properties":{"username":{"pattern":"^[0-9A-Za-z]{6,16}$","type":"string","description":"用户名称"},"password":{"type":"string","description":"密码"},"question":{"type":"string","description":"密保问题"},"answer":{"type":"string","description":"密码问题"}}},"R":{"type":"object","properties":{"code":{"type":"integer","format":"int32"},"message":{"type":"string"},"data":{"type":"object"}}},"User":{"type":"object","properties":{"name":{"type":"string"},"age":{"type":"integer","format":"int32"},"birthday":{"type":"string","format":"date-time"},"salary":{"type":"number","format":"double"},"isActive":{"type":"boolean"},"inMess":{"type":"string"}}}}},"x-openapi":{"x-setting":{"customCode":200,"language":"zh-CN","enableSwaggerModels":true,"swaggerModelName":"Swagger Models","enableReloadCacheParameter":false,"enableAfterScript":true,"enableDocumentManage":true,"enableVersion":false,"enableRequestCache":true,"enableFilterMultipartApis":false,"enableFilterMultipartApiMethodType":"POST","enableHost":false,"enableHostText":"","enableDynamicParameter":false,"enableDebug":true,"enableFooter":true,"enableFooterCustom":false,"enableSearch":true,"enableOpenApi":true,"enableHomeCustom":false,"enableGroup":true,"enableResponseCode":true},"x-markdownFiles":[]},"x-test123":"333"}
+2025-08-22 10:47:59 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - resolveTime: 00:00:00.002
+2025-08-22 10:47:59 [http-nio-8082-exec-5] INFO  com.xx.web.log.HttpLogEntity - ====================HTTP CALL FINISH====================

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.xx.pan.server.modules.log.mapper.RPanErrorLogMapper">
+
+    <sql id="Base_Column_List">
+        id,log_content,log_status,
+        create_user,create_time,update_user,
+        update_time
+    </sql>
+</mapper>

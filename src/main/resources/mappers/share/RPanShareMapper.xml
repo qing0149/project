@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.xx.pan.server.modules.share.mapper.RPanShareMapper">
+
+    <sql id="Base_Column_List">
+        share_id,share_name,share_type,
+        share_day_type,share_day,share_end_time,
+        share_url,share_code,share_status,
+        create_user,create_time
+    </sql>
+</mapper>

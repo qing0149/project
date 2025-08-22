@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.xx.pan.server.modules.file.mapper.RPanUserFileMapper">
+
+    <sql id="Base_Column_List">
+        file_id,user_id,parent_id,
+        real_file_id,filename,folder_flag,
+        file_size_desc,file_type,del_flag,
+        create_user,create_time,update_user,
+        update_time
+    </sql>
+</mapper>

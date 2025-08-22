@@ -1,0 +1,145 @@
+# 容器端口号
+server:
+  port: 8082
+
+# spring配置
+spring:
+  application:
+    name: r-pan-server
+  output:
+    ansi:
+      enabled: always
+  mvc:
+    servlet:
+      load-on-startup: 1
+  servlet:
+    multipart:
+      max-file-size: 3072MB
+      max-request-size: 3072MB
+  datasource:
+    type: com.alibaba.druid.pool.DruidDataSource
+    url: jdbc:mysql://127.0.0.1:3306/r_pan?serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    # druid 连接池管理
+    druid:
+      driver-class-name: com.mysql.cj.jdbc.Driver
+      # 初始化时建立物理连接的个数
+      initial-size: 5
+      # 连接池的最小空闲数量
+      min-idle: 5
+      # 连接池最大连接数量
+      max-active: 20
+      # 获取连接时最大等待时间，单位毫秒
+      max-wait: 60000
+      # 申请连接的时候检测，如果空闲时间大于timeBetweenEvictionRunsMillis，执行validationQuery检测连接是否有效。
+      test-while-idle: true
+      # 既作为检测的间隔时间又作为testWhileIdel执行的依据
+      time-between-eviction-runs-millis: 60000
+      # 销毁线程时检测当前连接的最后活动时间和当前时间差大于该值时，关闭当前连接(配置连接在池中的最小生存时间)
+      min-evictable-idle-time-millis: 30000
+      # 用来检测数据库连接是否有效的sql 必须是一个查询语句(oracle中为 select 1 from dual)
+      validation-query: select 'x'
+      # 申请连接时会执行validationQuery检测连接是否有效,开启会降低性能,默认为true
+      test-on-borrow: false
+      # 归还连接时会执行validationQuery检测连接是否有效,开启会降低性能,默认为true
+      test-on-return: false
+      # 是否缓存preparedStatement, 也就是PSCache,PSCache对支持游标的数据库性能提升巨大，比如说oracle,在mysql下建议关闭。
+      pool-prepared-statements: false
+      # 置监控统计拦截的filters，去掉后监控界面sql无法统计，stat: 监控统计、Slf4j:日志记录、waLL: 防御sqL注入
+      filters: stat,wall,slf4j
+      # 要启用PSCache，必须配置大于0，当大于0时，poolPreparedStatements自动触发修改为true。在Druid中，不会存在Oracle下PSCache占用内存过多的问题，可以把这个数值配置大一些，比如说100
+      max-pool-prepared-statement-per-connection-size: -1
+      # 合并多个DruidDataSource的监控数据
+      use-global-data-source-stat: true
+      # 关键修改，配置慢查询日志
+      filter:
+        stat:
+          enabled: true
+          # 慢SQL阈值（单位：毫秒）
+          slow-sql-millis: 2000
+          # 独立慢sql日志
+          log-slow-sql: true
+          # 合并相同SQL的统计
+          merge-sql: true
+      web-stat-filter:
+        # 是否启用StatFilter默认值true
+        enabled: true
+        # 添加过滤规则
+        url-pattern: /*
+        # 忽略过滤的格式
+        exclusions: /druid/*,*.js,*.gif,*.jpg,*.png,*.css,*.ico
+      stat-view-servlet:
+        # 是否启用StatViewServlet默认值true
+        enabled: true
+        # 访问路径为/druid时，跳转到StatViewServlet
+        url-pattern: /druid/*
+        # 是否能够重置数据
+        reset-enable: false
+        # 需要账号密码才能访问控制台，默认为root
+        login-username: druid
+        login-password: druid
+        # IP白名单
+        allow: 127.0.0.1
+
+# 日志配置 - 简化，让logback-spring.xml接管
+logging:
+  config: classpath:logback-spring.xml
+  level:
+    com.xx.pan: debug
+
+#@SqlMonitor
+sql:
+  monitor:
+    enabled: true       # 是否启用SQL监控
+    slow-threshold: 2000  # 超时阈值(ms)，可被@SqlMonitor覆盖
+excel:
+  templates:
+    worker: classpath:templates/worker.xlsx
+
+
+# MyBatis-Plus 配置
+mybatis-plus:
+  mapper-locations: classpath*:mappers/**/*.xml
+  configuration:
+    map-underscore-to-camel-case: true
+    cache-enabled: false
+    call-setters-on-nulls: true
+    jdbc-type-for-null: null
+    #    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    # 确保没有log-impl配置，让Logback接管
+
+# 其他配置...
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
+        exclude: env,beans
+
+#这个swagger的路径后面得去掉不让访问
+springdoc:
+  swagger-ui:
+    path: /swagger
+    tags-sorter: alpha
+    operations-sorter: order
+  api-docs:
+    path: /v3/api-docs
+  default-flat-param-object: true
+#  packages-to-scan: com.xx.pan.server
+  swagger2:
+    show: true
+    group-name: ${spring.application.name}
+    base-package: com.xx.pan
+    title: r-pan-server docs
+    description: r-pan-server docs
+    terms-of-service-url: http://127.0.0.1:${server.port}
+    contact-name: mq
+    contact-url: https://qing0149
+    contact-email: qing0149@163.com
+    version: 1.0
+knife4j:
+  enable: true
+  setting:
+    language: zh_cn
