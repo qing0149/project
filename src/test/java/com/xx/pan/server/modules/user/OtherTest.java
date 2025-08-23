@@ -1,31 +1,17 @@
 package com.xx.pan.server.modules.user;
 
-import cn.hutool.core.lang.Assert;
-import com.xx.core.exception.model.ServiceException;
 import com.xx.core.utils.excel.ExcelUtils;
 import com.xx.core.utils.excel.config.ExcelExportConfig;
 import com.xx.pan.server.RPanServerLauncher;
-import com.xx.pan.server.modules.file.service.IUserFileService;
-import com.xx.pan.server.modules.user.context.UserRegisterContext;
 import com.xx.pan.server.modules.user.mapper.RPanUserMapper;
-import com.xx.pan.server.modules.user.service.IUserService;
-
-import com.zaxxer.hikari.HikariDataSource;
 import lombok.extern.slf4j.Slf4j;
-import org.junit.jupiter.api.Test;
+import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.beans.factory.annotation.Value;
-import org.springframework.beans.factory.config.AutowireCapableBeanFactory;
-import org.springframework.beans.factory.config.ConfigurableListableBeanFactory;
-import org.springframework.boot.SpringBootConfiguration;
-import org.springframework.boot.autoconfigure.condition.SpringBootCondition;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.context.ApplicationContext;
-import org.springframework.context.ConfigurableApplicationContext;
-import org.springframework.test.context.ActiveProfiles;
 import org.springframework.test.context.junit4.SpringJUnit4ClassRunner;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -34,30 +20,24 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.util.ArrayList;
 import java.util.Date;
-import java.util.Iterator;
 import java.util.List;
 
 /**
  * @Description
- * @Date 2025/8/20 4:44
+ * @Date 2025/8/21 14:42
  */
-//@Runwith(SpringJUnit4ClassRunner.class)
+@RunWith(SpringJUnit4ClassRunner.class)
 @SpringBootTest(classes = RPanServerLauncher.class)
 @Transactional
 @Slf4j
-@ActiveProfiles("test")
-public class UserTest {
-    @Autowired
-    ApplicationContext context;
-    //    @Qualifier("UserFileService")
-    @Autowired
-    IUserFileService iUserFileService;
-    @Autowired
-    IUserService iUserService;
-    @Autowired
-    RPanUserMapper rPanUserMapper;
+public class OtherTest {
     @Value("${excel.templates.worker}")
     private String templatePath;
+    @Autowired
+    ApplicationContext context;
+    @Autowired
+    RPanUserMapper rPanUserMapper;
+
     @Test
     public void testExcel() throws Exception {
         System.out.println("模板路径: " + templatePath); // 添加这行
@@ -74,6 +54,7 @@ public class UserTest {
         config.setDataList(users);
         ExcelUtils.exportExcel(config);
     }
+
     @Test
     public void testResourceExists() {
         String path = "templates/worker.xlsx";
@@ -99,6 +80,7 @@ public class UserTest {
             }
         }
     }
+
     @Test
     public void testFrameWork() {
 
@@ -108,23 +90,6 @@ public class UserTest {
         } catch (Exception e) {
             System.err.println("数据源配置失败: " + e.getMessage());
         }
-    }
-
-    @Test
-    public void testFrameWor2() {
-    }
-
-    @Test
-//    @Transactional
-    public void testRegisterUser() throws ServiceException {
-        UserRegisterContext context = new UserRegisterContext();
-        context.setUsername("imooc");
-        context.setPassword("123456");
-        context.setQuestion("question");
-//        context.setAnswer("answer");
-        context.setAnswer("null");
-        Long register = iUserService.register(context);
-        Assert.isTrue(register.longValue() > 0L);
     }
 
     @Test
@@ -139,16 +104,12 @@ public class UserTest {
 
         ch.qos.logback.classic.Logger mybatisLogger = (ch.qos.logback.classic.Logger) LoggerFactory.getLogger("org.apache.ibatis");
         System.out.println("MyBatis日志级别: " + mybatisLogger.getLevel());
-
         // 检查过滤器是否加载
         System.out.println("=== 检查完成 ===");
     }
-
     @Test
     public void testSlowSql() {
         String s = rPanUserMapper.testSlowSQl(1);
         log.info(s);
-
     }
-
 }

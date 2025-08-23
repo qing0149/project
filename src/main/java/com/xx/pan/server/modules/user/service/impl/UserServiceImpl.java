@@ -1,21 +1,27 @@
 package com.xx.pan.server.modules.user.service.impl;
 
+import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import com.xx.cache.core.CacheConstants;
 import com.xx.core.exception.model.ServiceException;
-import com.xx.core.rest.ResponseCode;
+import com.xx.core.jwt.JwtBuilder;
+import com.xx.core.jwt.JwtConfig;
 import com.xx.core.utils.security.IdUtil;
 import com.xx.core.utils.security.PasswordUtil;
 import com.xx.pan.server.modules.file.constants.FileConstants;
 import com.xx.pan.server.modules.file.context.CreateFolderContext;
-import com.xx.pan.server.modules.file.service.IFileService;
 import com.xx.pan.server.modules.file.service.IUserFileService;
+import com.xx.pan.server.modules.user.constants.USerConstants;
+import com.xx.pan.server.modules.user.context.UserLoginContext;
 import com.xx.pan.server.modules.user.context.UserRegisterContext;
 import com.xx.pan.server.modules.user.converter.UserConverter;
 import com.xx.pan.server.modules.user.entity.RPanUser;
-import com.xx.pan.server.modules.user.service.IUserService;
 import com.xx.pan.server.modules.user.mapper.RPanUserMapper;
+import com.xx.pan.server.modules.user.service.IUserService;
+import com.xx.web.common.UserBean;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.cache.Cache;
+import org.springframework.cache.CacheManager;
 import org.springframework.stereotype.Service;
 
 import java.util.Date;
@@ -30,6 +36,8 @@ public class UserServiceImpl extends ServiceImpl<RPanUserMapper, RPanUser> imple
     private UserConverter userConverter;
     @Autowired
     private IUserFileService iUserFileService;
+    @Autowired
+    private CacheManager cacheManager;
 
     /**
      * 用户注册的业务实现
@@ -50,6 +58,95 @@ public class UserServiceImpl extends ServiceImpl<RPanUserMapper, RPanUser> imple
         doRegister(userRegisterContext);
         createUserRootFolder(userRegisterContext);
         return userRegisterContext.getEntity().getUserId();
+    }
+
+    /**
+     * 1.用户登陆实现
+     * 2.生成具有时效性的accessToken
+     * 3.将accessToken缓存起来，和用户基本信息
+     *
+     * @param userLoginContext
+     * @return
+     */
+    @Override
+    public String login(UserLoginContext userLoginContext) {
+        checkLoginInfo(userLoginContext);
+        generateAndSaveAccessToken(userLoginContext);
+        return userLoginContext.getAccessToken();
+    }
+
+    /**
+     * 用户推出登录缓存
+     * @param userId
+     * @return
+     */
+
+    @Override
+    public void exit(Long userId) {
+        try {
+            Cache cache = cacheManager.getCache(CacheConstants.CACHE_NAME);
+            cache.evict(USerConstants.USER_LOGIN_PREFIX + userId);
+        } catch (Exception e) {
+            throw new ServiceException("退出失败");
+        }
+    }
+
+
+    /**
+     * 生成并保护登陆后凭证
+     * @param userLoginContext
+     */
+
+    private void generateAndSaveAccessToken(UserLoginContext userLoginContext) {
+        RPanUser entity = userLoginContext.getEntity();
+        String accessToken = JwtBuilder.generateToken(
+                JwtConfig.builder()
+                        .subject(userLoginContext.getUsername())
+                        .claimKey(USerConstants.LOGIN_USER_ID)
+                        .claimValue(entity.getUserId())
+                        .expire(USerConstants.ONE_DAY_LONG) // 24小时
+                        .build()
+        );;
+        UserBean userBean = new UserBean();
+        userBean.setUserId(entity.getUserId())
+                .setToken(userLoginContext.getAccessToken());
+        Cache cache = cacheManager.getCache(CacheConstants.CACHE_NAME);
+        cache.put(USerConstants.USER_LOGIN_PREFIX + entity.getUserId(), userBean);
+        userLoginContext.setAccessToken(accessToken);
+    }
+
+    /**
+     * 校验用户名密码
+     *
+     * @param userLoginContext
+     */
+    private void checkLoginInfo(UserLoginContext userLoginContext) {
+        String username = userLoginContext.getUsername();
+        String password = userLoginContext.getPassword();
+        RPanUser entity = getRPanUserByUserName(username);
+        if (Objects.isNull(entity)) {
+            throw new ServiceException("用户名称不存在");
+        }
+        String salt = entity.getSalt();
+        String encPassword = PasswordUtil.encryptPassword(salt, password);
+        String dbPassword = entity.getPassword();
+        if (!Objects.equals(encPassword, dbPassword)) {
+            throw new ServiceException("密码信息不正确");
+        }
+        userLoginContext.setEntity(entity);
+    }
+
+    /**
+     * 获取用户实体信息
+     *
+     * @param username
+     * @return
+     */
+
+    private RPanUser getRPanUserByUserName(String username) {
+        LambdaQueryWrapper<RPanUser> qw = new LambdaQueryWrapper<>();
+        qw.eq(RPanUser::getUsername, username);
+        return getOne(qw);
     }
 
     /**

@@ -8,3 +8,163 @@
 ===>SQL:INSERT INTO r_pan_user_file ( file_id, user_id, parent_id, filename, folder_flag, del_flag, create_user, create_time, update_user, update_time ) VALUES ( '1958720755489509376', '1958720754755506176', '0', '全部文件', '1', '0', '1958720754755506176', '2025-08-22 10:39:54.038', '1958720754755506176', '2025-08-22 10:39:54.038' ) 
 ===>RESULT : TIME:5ms | TOTAL:1
 
+2025-08-23 14:45:44 [main] INFO  SQL_LOGGER - 2025-08-23 14:45:44 |
+===>method:com.xx.pan.server.modules.user.mapper.RPanUserMapper.insert
+===>SQL:INSERT INTO r_pan_user ( user_id, username, password, salt, question, answer, create_time, update_time ) VALUES ( '1959145011910217728', 'imooc', 'xg4rGTXYLcejESVCHT566pFNQyeJiHXPy20NzE57mdo=', 'UXUkY01jkGXXEXTfKO/Jyg==', 'question', 'null', '2025-08-23 14:45:44.65', '2025-08-23 14:45:44.65' ) 
+===>RESULT : TIME:108ms | TOTAL:1
+
+2025-08-23 14:45:44 [main] INFO  SQL_LOGGER - 2025-08-23 14:45:44 |
+===>method:com.xx.pan.server.modules.file.mapper.RPanUserFileMapper.insert
+===>SQL:INSERT INTO r_pan_user_file ( file_id, user_id, parent_id, filename, folder_flag, del_flag, create_user, create_time, update_user, update_time ) VALUES ( '1959145012593889280', '1959145011910217728', '0', '全部文件', '1', '0', '1959145011910217728', '2025-08-23 14:45:44.814', '1959145011910217728', '2025-08-23 14:45:44.814' ) 
+===>RESULT : TIME:4ms | TOTAL:1
+
+2025-08-23 14:50:14 [main] INFO  SQL_LOGGER - 2025-08-23 14:50:14 |
+===>method:com.xx.pan.server.modules.user.mapper.RPanUserMapper.insert
+===>SQL:INSERT INTO r_pan_user ( user_id, username, password, salt, question, answer, create_time, update_time ) VALUES ( '1959146144095473664', 'imooc', 'k/3XTUrsM/bN2rIBiv5TB44sqbIkWWZPfKTLbjw0a9o=', 'DvV0lyrRjGTbrSrb4EdgCA==', 'question', 'null', '2025-08-23 14:50:14.584', '2025-08-23 14:50:14.584' ) 
+===>RESULT : TIME:108ms | TOTAL:1
+
+2025-08-23 14:50:14 [main] INFO  SQL_LOGGER - 2025-08-23 14:50:14 |
+===>method:com.xx.pan.server.modules.file.mapper.RPanUserFileMapper.insert
+===>SQL:INSERT INTO r_pan_user_file ( file_id, user_id, parent_id, filename, folder_flag, del_flag, create_user, create_time, update_user, update_time ) VALUES ( '1959146144724619264', '1959146144095473664', '0', '全部文件', '1', '0', '1959146144095473664', '2025-08-23 14:50:14.736', '1959146144095473664', '2025-08-23 14:50:14.736' ) 
+===>RESULT : TIME:4ms | TOTAL:1
+
+2025-08-23 14:51:38 [main] INFO  SQL_LOGGER - 2025-08-23 14:51:38 |
+===>method:com.xx.pan.server.modules.user.mapper.RPanUserMapper.insert
+===>SQL:INSERT INTO r_pan_user ( user_id, username, password, salt, question, answer, create_time, update_time ) VALUES ( '1959146495141941248', 'imooc', '6NMyH2prJFdsh46R38SALtyXSL2EYJapBoJJl6P2Ib8=', 'Hzp2twbF+tbshnfWxu8sEg==', 'question', 'null', '2025-08-23 14:51:38.28', '2025-08-23 14:51:38.28' ) 
+===>RESULT : TIME:106ms | TOTAL:1
+
+2025-08-23 14:51:38 [main] INFO  SQL_LOGGER - 2025-08-23 14:51:38 |
+===>method:com.xx.pan.server.modules.file.mapper.RPanUserFileMapper.insert
+===>SQL:INSERT INTO r_pan_user_file ( file_id, user_id, parent_id, filename, folder_flag, del_flag, create_user, create_time, update_user, update_time ) VALUES ( '1959146495766892544', '1959146495141941248', '0', '全部文件', '1', '0', '1959146495141941248', '2025-08-23 14:51:38.43', '1959146495141941248', '2025-08-23 14:51:38.43' ) 
+===>RESULT : TIME:4ms | TOTAL:1
+
+2025-08-23 14:54:11 [main] INFO  SQL_LOGGER - 2025-08-23 14:54:11 |
+===>method:com.xx.pan.server.modules.user.mapper.RPanUserMapper.insert
+===>SQL:INSERT INTO r_pan_user ( user_id, username, password, salt, question, answer, create_time, update_time ) VALUES ( '1959147139026325504', 'imooc', 'zAeNMEXdaeABUd2CnzkrsICPY/0+k+lLpmhlEMOtMzg=', 'UFWSRvZu4id9TTf7KrGgJA==', 'question', 'null', '2025-08-23 14:54:11.794', '2025-08-23 14:54:11.794' ) 
+===>RESULT : TIME:106ms | TOTAL:1
+
+2025-08-23 14:54:12 [main] INFO  SQL_LOGGER - 2025-08-23 14:54:12 |
+===>method:com.xx.pan.server.modules.file.mapper.RPanUserFileMapper.insert
+===>SQL:INSERT INTO r_pan_user_file ( file_id, user_id, parent_id, filename, folder_flag, del_flag, create_user, create_time, update_user, update_time ) VALUES ( '1959147139659665408', '1959147139026325504', '0', '全部文件', '1', '0', '1959147139026325504', '2025-08-23 14:54:11.945', '1959147139026325504', '2025-08-23 14:54:11.945' ) 
+===>RESULT : TIME:2ms | TOTAL:1
+
+2025-08-23 14:56:50 [main] INFO  SQL_LOGGER - 2025-08-23 14:56:50 |
+===>method:com.xx.pan.server.modules.user.mapper.RPanUserMapper.insert
+===>SQL:INSERT INTO r_pan_user ( user_id, username, password, salt, question, answer, create_time, update_time ) VALUES ( '1959147802229673984', 'imooc', '7Q3RxoEM1KAesyDSDnF8jVaQdbJot/JKs88FPKGCXPg=', 'TR5XBrHzhYjUI+Sei0mgWA==', 'question', 'null', '2025-08-23 14:56:49.914', '2025-08-23 14:56:49.914' ) 
+===>RESULT : TIME:363ms | TOTAL:1
+
+2025-08-23 14:56:50 [main] INFO  SQL_LOGGER - 2025-08-23 14:56:50 |
+===>method:com.xx.pan.server.modules.file.mapper.RPanUserFileMapper.insert
+===>SQL:INSERT INTO r_pan_user_file ( file_id, user_id, parent_id, filename, folder_flag, del_flag, create_user, create_time, update_user, update_time ) VALUES ( '1959147804586872832', '1959147802229673984', '0', '全部文件', '1', '0', '1959147802229673984', '2025-08-23 14:56:50.478', '1959147802229673984', '2025-08-23 14:56:50.478' ) 
+===>RESULT : TIME:12ms | TOTAL:1
+
+2025-08-23 16:13:39 [main] INFO  SQL_LOGGER - 2025-08-23 16:13:39 |
+===>method:com.xx.pan.server.modules.user.mapper.RPanUserMapper.insert
+===>SQL:INSERT INTO r_pan_user ( user_id, username, password, salt, question, answer, create_time, update_time ) VALUES ( '1959167136289198080', 'imooc', 'AwlbNJhFJDtk9hHT4ZpxOAHUzD8WlPBpxOsYo3mt3vQ=', 'CLoZT+b0Oa7Og9fmEUlIpg==', 'question', 'null', '2025-08-23 16:13:39.513', '2025-08-23 16:13:39.513' ) 
+===>RESULT : TIME:108ms | TOTAL:1
+
+2025-08-23 16:13:39 [main] INFO  SQL_LOGGER - 2025-08-23 16:13:39 |
+===>method:com.xx.pan.server.modules.file.mapper.RPanUserFileMapper.insert
+===>SQL:INSERT INTO r_pan_user_file ( file_id, user_id, parent_id, filename, folder_flag, del_flag, create_user, create_time, update_user, update_time ) VALUES ( '1959167136909955072', '1959167136289198080', '0', '全部文件', '1', '0', '1959167136289198080', '2025-08-23 16:13:39.661', '1959167136289198080', '2025-08-23 16:13:39.661' ) 
+===>RESULT : TIME:3ms | TOTAL:1
+
+2025-08-23 16:16:28 [main] INFO  SQL_LOGGER - 2025-08-23 16:16:28 |
+===>method:com.xx.pan.server.modules.user.mapper.RPanUserMapper.insert
+===>SQL:INSERT INTO r_pan_user ( user_id, username, password, salt, question, answer, create_time, update_time ) VALUES ( '1959167844069609472', 'imooc', 'sikdurUC3JwF1VsYbP28iB1805z9YGPHgVLoxWRxInw=', 'zS/HjWvR8Auzgeld8KxGTA==', 'question', 'null', '2025-08-23 16:16:28.261', '2025-08-23 16:16:28.261' ) 
+===>RESULT : TIME:114ms | TOTAL:1
+
+2025-08-23 16:16:28 [main] INFO  SQL_LOGGER - 2025-08-23 16:16:28 |
+===>method:com.xx.pan.server.modules.file.mapper.RPanUserFileMapper.insert
+===>SQL:INSERT INTO r_pan_user_file ( file_id, user_id, parent_id, filename, folder_flag, del_flag, create_user, create_time, update_user, update_time ) VALUES ( '1959167844719726592', '1959167844069609472', '0', '全部文件', '1', '0', '1959167844069609472', '2025-08-23 16:16:28.416', '1959167844069609472', '2025-08-23 16:16:28.416' ) 
+===>RESULT : TIME:3ms | TOTAL:1
+
+2025-08-23 16:36:49 [main] INFO  SQL_LOGGER - 2025-08-23 16:36:49 |
+===>method:com.xx.pan.server.modules.user.mapper.RPanUserMapper.insert
+===>SQL:INSERT INTO r_pan_user ( user_id, username, password, salt, question, answer, create_time, update_time ) VALUES ( '1959172965998465024', 'imooc', 'h/EJMjoh2AZt/E7Jkc8CoYbbAT7y1avu3x6yhX9xsbo=', 'HE99fCLWfxbzKvbtZBFp5w==', 'question', 'null', '2025-08-23 16:36:49.424', '2025-08-23 16:36:49.424' ) 
+===>RESULT : TIME:110ms | TOTAL:1
+
+2025-08-23 16:36:49 [main] INFO  SQL_LOGGER - 2025-08-23 16:36:49 |
+===>method:com.xx.pan.server.modules.file.mapper.RPanUserFileMapper.insert
+===>SQL:INSERT INTO r_pan_user_file ( file_id, user_id, parent_id, filename, folder_flag, del_flag, create_user, create_time, update_user, update_time ) VALUES ( '1959172966635999232', '1959172965998465024', '0', '全部文件', '1', '0', '1959172965998465024', '2025-08-23 16:36:49.578', '1959172965998465024', '2025-08-23 16:36:49.578' ) 
+===>RESULT : TIME:3ms | TOTAL:1
+
+2025-08-23 16:37:47 [main] INFO  SQL_LOGGER - 2025-08-23 16:37:47 |
+===>method:com.xx.pan.server.modules.user.mapper.RPanUserMapper.insert
+===>SQL:INSERT INTO r_pan_user ( user_id, username, password, salt, question, answer, create_time, update_time ) VALUES ( '1959173205354811392', 'imooc', 'khVAMMIPLMUePt0343I2BcC1RRnvIaubzwtVi689QsM=', 'ltBVmqAzgrvQVZQjCbzBSg==', 'question', 'null', '2025-08-23 16:37:46.491', '2025-08-23 16:37:46.491' ) 
+===>RESULT : TIME:389ms | TOTAL:1
+
+2025-08-23 16:37:47 [main] INFO  SQL_LOGGER - 2025-08-23 16:37:47 |
+===>method:com.xx.pan.server.modules.file.mapper.RPanUserFileMapper.insert
+===>SQL:INSERT INTO r_pan_user_file ( file_id, user_id, parent_id, filename, folder_flag, del_flag, create_user, create_time, update_user, update_time ) VALUES ( '1959173207963668480', '1959173205354811392', '0', '全部文件', '1', '0', '1959173205354811392', '2025-08-23 16:37:47.115', '1959173205354811392', '2025-08-23 16:37:47.115' ) 
+===>RESULT : TIME:14ms | TOTAL:1
+
+2025-08-23 16:39:46 [main] INFO  SQL_LOGGER - 2025-08-23 16:39:46 |
+===>method:com.xx.pan.server.modules.user.mapper.RPanUserMapper.insert
+===>SQL:INSERT INTO r_pan_user ( user_id, username, password, salt, question, answer, create_time, update_time ) VALUES ( '1959173706288926720', 'imooc', 'dgamMKxwUibH9IAvKNnnkVliyj4gVpDM+6l2Jr0Y20w=', 'kZVuc3jKGrOxLKdQXYgH3w==', 'question', 'null', '2025-08-23 16:39:45.923', '2025-08-23 16:39:45.923' ) 
+===>RESULT : TIME:110ms | TOTAL:1
+
+2025-08-23 16:39:46 [main] INFO  SQL_LOGGER - 2025-08-23 16:39:46 |
+===>method:com.xx.pan.server.modules.file.mapper.RPanUserFileMapper.insert
+===>SQL:INSERT INTO r_pan_user_file ( file_id, user_id, parent_id, filename, folder_flag, del_flag, create_user, create_time, update_user, update_time ) VALUES ( '1959173706922266624', '1959173706288926720', '0', '全部文件', '1', '0', '1959173706288926720', '2025-08-23 16:39:46.074', '1959173706288926720', '2025-08-23 16:39:46.074' ) 
+===>RESULT : TIME:2ms | TOTAL:1
+
+2025-08-23 16:40:34 [main] INFO  SQL_LOGGER - 2025-08-23 16:40:34 |
+===>method:com.xx.pan.server.modules.user.mapper.RPanUserMapper.insert
+===>SQL:INSERT INTO r_pan_user ( user_id, username, password, salt, question, answer, create_time, update_time ) VALUES ( '1959173908768952320', 'imooc', 'KynqUpgR9S+sn751tj8ptPwrRf6kNp+N81eb70ngzJ8=', 'XloZJsvZCvWQT67E0YYe7Q==', 'question', 'null', '2025-08-23 16:40:34.198', '2025-08-23 16:40:34.198' ) 
+===>RESULT : TIME:110ms | TOTAL:1
+
+2025-08-23 16:40:34 [main] INFO  SQL_LOGGER - 2025-08-23 16:40:34 |
+===>method:com.xx.pan.server.modules.file.mapper.RPanUserFileMapper.insert
+===>SQL:INSERT INTO r_pan_user_file ( file_id, user_id, parent_id, filename, folder_flag, del_flag, create_user, create_time, update_user, update_time ) VALUES ( '1959173909393903616', '1959173908768952320', '0', '全部文件', '1', '0', '1959173908768952320', '2025-08-23 16:40:34.348', '1959173908768952320', '2025-08-23 16:40:34.348' ) 
+===>RESULT : TIME:2ms | TOTAL:1
+
+2025-08-23 16:40:49 [main] INFO  SQL_LOGGER - 2025-08-23 16:40:49 |
+===>method:com.xx.pan.server.modules.user.mapper.RPanUserMapper.insert
+===>SQL:INSERT INTO r_pan_user ( user_id, username, password, salt, question, answer, create_time, update_time ) VALUES ( '1959173973638057984', 'imooc', '/RQY7I2lfWdwSRbNBXHfbMIyHlLgLgDaBsG6188EwNU=', '1f3xDZssagjeIqbhaxo4pA==', 'question', 'null', '2025-08-23 16:40:49.664', '2025-08-23 16:40:49.664' ) 
+===>RESULT : TIME:107ms | TOTAL:1
+
+2025-08-23 16:40:49 [main] INFO  SQL_LOGGER - 2025-08-23 16:40:49 |
+===>method:com.xx.pan.server.modules.file.mapper.RPanUserFileMapper.insert
+===>SQL:INSERT INTO r_pan_user_file ( file_id, user_id, parent_id, filename, folder_flag, del_flag, create_user, create_time, update_user, update_time ) VALUES ( '1959173974258814976', '1959173973638057984', '0', '全部文件', '1', '0', '1959173973638057984', '2025-08-23 16:40:49.813', '1959173973638057984', '2025-08-23 16:40:49.813' ) 
+===>RESULT : TIME:3ms | TOTAL:1
+
+2025-08-23 19:46:09 [main] INFO  SQL_LOGGER - 2025-08-23 19:46:09 |
+===>method:com.xx.pan.server.modules.user.mapper.RPanUserMapper.insert
+===>SQL:INSERT INTO r_pan_user ( user_id, username, password, salt, question, answer, create_time, update_time ) VALUES ( '1959220613392568320', 'imooc', 'FMfqvgjtL5zVD2aSLRJe6gD/AbAEwV1gJBrNN4ExjoM=', 'E36yrDTAHv3Gqo2L7+HdLA==', 'question', 'null', '2025-08-23 19:46:09.448', '2025-08-23 19:46:09.448' ) 
+===>RESULT : TIME:111ms | TOTAL:1
+
+2025-08-23 19:46:09 [main] INFO  SQL_LOGGER - 2025-08-23 19:46:09 |
+===>method:com.xx.pan.server.modules.file.mapper.RPanUserFileMapper.insert
+===>SQL:INSERT INTO r_pan_user_file ( file_id, user_id, parent_id, filename, folder_flag, del_flag, create_user, create_time, update_user, update_time ) VALUES ( '1959220614034296832', '1959220613392568320', '0', '全部文件', '1', '0', '1959220613392568320', '2025-08-23 19:46:09.603', '1959220613392568320', '2025-08-23 19:46:09.603' ) 
+===>RESULT : TIME:3ms | TOTAL:1
+
+2025-08-23 19:46:09 [main] INFO  SQL_LOGGER - 2025-08-23 19:46:09 |
+===>method:com.xx.pan.server.modules.user.mapper.RPanUserMapper.insert
+===>SQL:INSERT INTO r_pan_user ( user_id, username, password, salt, question, answer, create_time, update_time ) VALUES ( '1959220614525030400', 'imooc', '1A7IfC7WGnuxojb5APmht43H8jfxGF38kGB/pmeoLdQ=', 'Q4RBeQNAdfuZNL2jn+mRCw==', 'question', 'null', '2025-08-23 19:46:09.718', '2025-08-23 19:46:09.718' ) 
+===>RESULT : TIME:4ms | TOTAL:1
+
+2025-08-23 19:46:09 [main] INFO  SQL_LOGGER - 2025-08-23 19:46:09 |
+===>method:com.xx.pan.server.modules.file.mapper.RPanUserFileMapper.insert
+===>SQL:INSERT INTO r_pan_user_file ( file_id, user_id, parent_id, filename, folder_flag, del_flag, create_user, create_time, update_user, update_time ) VALUES ( '1959220614550196224', '1959220614525030400', '0', '全部文件', '1', '0', '1959220614525030400', '2025-08-23 19:46:09.724', '1959220614525030400', '2025-08-23 19:46:09.724' ) 
+===>RESULT : TIME:4ms | TOTAL:1
+
+2025-08-23 19:46:09 [main] INFO  SQL_LOGGER - 2025-08-23 19:46:09 |
+===>method:com.xx.pan.server.modules.user.mapper.RPanUserMapper.insert
+===>SQL:INSERT INTO r_pan_user ( user_id, username, password, salt, question, answer, create_time, update_time ) VALUES ( '1959220614625693696', 'imooc', 'UiJtkx8tGhNBEZjDtzEYOAlaOTKogoWJcuyY2AlLNWI=', 'hOE48udSp2UbeQi4nRhg7A==', 'question', 'null', '2025-08-23 19:46:09.742', '2025-08-23 19:46:09.742' ) 
+===>RESULT : TIME:4ms | TOTAL:1
+
+2025-08-23 19:46:09 [main] INFO  SQL_LOGGER - 2025-08-23 19:46:09 |
+===>method:com.xx.pan.server.modules.file.mapper.RPanUserFileMapper.insert
+===>SQL:INSERT INTO r_pan_user_file ( file_id, user_id, parent_id, filename, folder_flag, del_flag, create_user, create_time, update_user, update_time ) VALUES ( '1959220614650859520', '1959220614625693696', '0', '全部文件', '1', '0', '1959220614625693696', '2025-08-23 19:46:09.748', '1959220614625693696', '2025-08-23 19:46:09.748' ) 
+===>RESULT : TIME:2ms | TOTAL:1
+
+2025-08-23 19:46:09 [main] INFO  SQL_LOGGER - 2025-08-23 19:46:09 |
+===>method:com.xx.pan.server.modules.user.mapper.RPanUserMapper.insert
+===>SQL:INSERT INTO r_pan_user ( user_id, username, password, salt, question, answer, create_time, update_time ) VALUES ( '1959220614730551296', 'imooc', 'HlqkF7woGuMOdALpcVCRLQiGMWvum1Jzi7q6tLQo/Yw=', 'bQoMXHGt/c4cs5sJU4pykg==', 'question', 'null', '2025-08-23 19:46:09.767', '2025-08-23 19:46:09.767' ) 
+===>RESULT : TIME:3ms | TOTAL:1
+
+2025-08-23 19:46:09 [main] INFO  SQL_LOGGER - 2025-08-23 19:46:09 |
+===>method:com.xx.pan.server.modules.file.mapper.RPanUserFileMapper.insert
+===>SQL:INSERT INTO r_pan_user_file ( file_id, user_id, parent_id, filename, folder_flag, del_flag, create_user, create_time, update_user, update_time ) VALUES ( '1959220614751522816', '1959220614730551296', '0', '全部文件', '1', '0', '1959220614730551296', '2025-08-23 19:46:09.772', '1959220614730551296', '2025-08-23 19:46:09.772' ) 
+===>RESULT : TIME:4ms | TOTAL:1
+

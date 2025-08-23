@@ -5,10 +5,46 @@
     <option name="originalFiles">
       <list>
         <option value="$PROJECT_DIR$/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/pom.xml" />
       </list>
     </option>
+    <option name="ignoredFiles">
+      <set>
+        <option value="$PROJECT_DIR$/../../common/common-api/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-bloom-filter/bloom-filter-core/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-bloom-filter/bloom-filter-local/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-bloom-filter/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-cache/cache-caffeine/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-cache/cache-core/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-cache/cache-redis/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-cache/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-file/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-lock/local-redis/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-lock/lock-core/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-lock/lock-local/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-lock/lock-zookeeper/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-lock/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-orm/mybatis-plus/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-orm/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-schedule/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-schedule/schedlue-local/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-storage-engine/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-storage-engine/storage-engine-core/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-storage-engine/storage-engine-fastdfs/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-storage-engine/storage-engine-local/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-storage-engine/storage-engine-oss/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-stream/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-stream/stream-core/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-stream/stream-kafuka/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-stream/stream-rocketmq/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-web/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-web/web-service/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/common-web/web-swagger2/pom.xml" />
+        <option value="$PROJECT_DIR$/../../common/pom.xml" />
+      </set>
+    </option>
   </component>
-  <component name="ProjectRootManager" version="2" languageLevel="JDK_17" default="true" project-jdk-name="17" project-jdk-type="JavaSDK">
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_17" project-jdk-name="17" project-jdk-type="JavaSDK">
     <output url="file://$PROJECT_DIR$/out" />
   </component>
 </project>

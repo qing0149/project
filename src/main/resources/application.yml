@@ -16,6 +16,23 @@ spring:
     multipart:
       max-file-size: 3072MB
       max-request-size: 3072MB
+  data:
+    redis:
+      host: 127.0.0.1
+      port: 6379
+      database: 0
+      password:
+      #连接超市时间
+      connect-timeout: 3000ms
+      #操作超时时间
+      timeout: 3000ms
+      lettuce:
+        pool:
+          max-active: 16
+          max-idle: 8
+          min-idle: 0
+          max-wait: 3000ms
+
   datasource:
     type: com.alibaba.druid.pool.DruidDataSource
     url: jdbc:mysql://127.0.0.1:3306/r_pan?serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
@@ -83,6 +100,7 @@ spring:
         # IP白名单
         allow: 127.0.0.1
 
+
 # 日志配置 - 简化，让logback-spring.xml接管
 logging:
   config: classpath:logback-spring.xml
@@ -127,7 +145,7 @@ springdoc:
   api-docs:
     path: /v3/api-docs
   default-flat-param-object: true
-#  packages-to-scan: com.xx.pan.server
+  #  packages-to-scan: com.xx.pan.server
   swagger2:
     show: true
     group-name: ${spring.application.name}

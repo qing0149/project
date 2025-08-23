@@ -1,6 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="Encoding" defaultCharsetForPropertiesFiles="UTF-8">
+    <file url="file://$PROJECT_DIR$/../../common/common-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-bloom-filter/bloom-filter-core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-bloom-filter/bloom-filter-core/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-bloom-filter/bloom-filter-local/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-bloom-filter/bloom-filter-local/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-bloom-filter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-bloom-filter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-cache/cache-caffeine/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-cache/cache-caffeine/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-cache/cache-core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-cache/cache-core/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-cache/cache-redis/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-cache/cache-redis/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-cache/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-cache/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-file/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-file/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-lock/local-redis/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-lock/local-redis/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-lock/lock-core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-lock/lock-core/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-lock/lock-local/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-lock/lock-local/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-lock/lock-zookeeper/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-lock/lock-zookeeper/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-lock/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-lock/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-orm/mybatis-plus/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-orm/mybatis-plus/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-orm/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-orm/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-schedule/schedlue-local/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-schedule/schedlue-local/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-schedule/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-schedule/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-storage-engine/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-storage-engine/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-storage-engine/storage-engine-core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-storage-engine/storage-engine-core/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-storage-engine/storage-engine-fastdfs/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-storage-engine/storage-engine-fastdfs/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-storage-engine/storage-engine-local/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-storage-engine/storage-engine-local/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-storage-engine/storage-engine-oss/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-storage-engine/storage-engine-oss/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-stream/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-stream/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-stream/stream-core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-stream/stream-core/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-stream/stream-kafuka/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-stream/stream-kafuka/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-stream/stream-rocketmq/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-stream/stream-rocketmq/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-web/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-web/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-web/web-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-web/web-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-web/web-swagger2/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/common-web/web-swagger2/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../common/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
     <file url="PROJECT" charset="UTF-8" />
   </component>

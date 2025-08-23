@@ -7,11 +7,14 @@ import com.xx.core.rest.R;
 import com.xx.core.utils.excel.ExcelUtils;
 import com.xx.core.utils.excel.config.ExcelExportConfig;
 import com.xx.core.utils.security.IdUtil;
+import com.xx.pan.server.modules.user.context.UserLoginContext;
 import com.xx.pan.server.modules.user.context.UserRegisterContext;
 import com.xx.pan.server.modules.user.converter.UserConverter;
 import com.xx.pan.server.modules.user.entity.RPanUser;
+import com.xx.pan.server.modules.user.po.UserLoginPo;
 import com.xx.pan.server.modules.user.po.UserRegisterPo;
 import com.xx.pan.server.modules.user.service.IUserService;
+import com.xx.web.common.BaseController;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.responses.ApiResponse;
 import io.swagger.v3.oas.annotations.responses.ApiResponses;
@@ -35,7 +38,7 @@ import java.util.List;
 @RequestMapping
 @Tag(name = "用户管理", description = "用户管理用hi")
 @Slf4j
-public class UserController {
+public class UserController extends BaseController {
 
     @Autowired
     @Qualifier("UserService")
@@ -57,6 +60,24 @@ public class UserController {
         Long userId = iUserService.register(userRegisterContext);
         return R.data(IdUtil.encrypt(userId));
     }
+
+    @PostMapping("/login")
+    @Operation(summary = "用户登录接口", description = "该几口提供用户登录功能，成功登录之后会返回accessToken提后后续服务使用")
+//    @ApiResponses()
+    public R login(@Validated @RequestBody UserLoginPo po) throws ServiceException {
+        UserLoginContext userLoginContext = userConverter.userLoginPo2UserLoginContext(po);
+        String accessToken = iUserService.login(userLoginContext);
+        return R.data(accessToken);
+    }
+
+    @PostMapping("/exit")
+    @Operation(summary = "用户登出")
+    public R exit() throws ServiceException {
+        Long userId = this.getUserId();
+        iUserService.exit(userId);
+        return R.data("退出登录成功");
+    }
+
 
     @GetMapping("/test")
     public void test() throws ServiceException {

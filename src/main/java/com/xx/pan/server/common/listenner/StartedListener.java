@@ -3,10 +3,6 @@ package com.xx.pan.server.common.listenner;
 
 import lombok.extern.log4j.Log4j2;
 import org.springframework.beans.factory.annotation.Value;
-import org.springframework.beans.factory.config.ConfigurableListableBeanFactory;
-import org.springframework.boot.SpringBootConfiguration;
-import org.springframework.boot.ansi.AnsiColor;
-import org.springframework.boot.ansi.AnsiOutput;
 import org.springframework.boot.context.event.ApplicationReadyEvent;
 import org.springframework.context.ApplicationListener;
 import org.springframework.context.ConfigurableApplicationContext;
@@ -28,8 +24,6 @@ public class StartedListener implements ApplicationListener<ApplicationReadyEven
      */
     @Value("${spring.application.name}")
     private String serviceName;
-    @Value("${springdoc.swagger-ui.path}")
-    private String swaggerUrl;
     @Value("${springdoc.swagger2.title}")
     private String title;
 
@@ -37,15 +31,13 @@ public class StartedListener implements ApplicationListener<ApplicationReadyEven
     public void onApplicationEvent(ApplicationReadyEvent applicationReadyEvent) {
         String serverPort = applicationReadyEvent.getApplicationContext().getEnvironment().getProperty("server.port");
         String serverUrl = String.format("http://%s:%s", "127.0.0.1", serverPort);
-        log.info(serviceName + "服务启动:" + serverUrl);
+        log.info("{} 服务启动:{}", serviceName, serverUrl);
         if (checkShowServerDoc(applicationReadyEvent.getApplicationContext())) {
-            log.info(title+":"+serverUrl +swaggerUrl);
+            log.info("{}:{}/doc.html", title, serverUrl);
         }
     }
-
     /**
      * 校验是否开启了接口文档
-     *
      * @param applicationContext
      * @return
      */
