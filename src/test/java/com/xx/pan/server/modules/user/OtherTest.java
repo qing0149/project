@@ -107,9 +107,12 @@ public class OtherTest {
         // 检查过滤器是否加载
         System.out.println("=== 检查完成 ===");
     }
+
     @Test
     public void testSlowSql() {
         String s = rPanUserMapper.testSlowSQl(1);
         log.info(s);
     }
+
+
 }

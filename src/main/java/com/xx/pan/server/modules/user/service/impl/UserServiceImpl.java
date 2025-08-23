@@ -3,6 +3,7 @@ package com.xx.pan.server.modules.user.service.impl;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import com.xx.cache.core.CacheConstants;
+import com.xx.core.constant.UserModuleConstants;
 import com.xx.core.exception.model.ServiceException;
 import com.xx.core.jwt.JwtBuilder;
 import com.xx.core.jwt.JwtConfig;
@@ -11,7 +12,7 @@ import com.xx.core.utils.security.PasswordUtil;
 import com.xx.pan.server.modules.file.constants.FileConstants;
 import com.xx.pan.server.modules.file.context.CreateFolderContext;
 import com.xx.pan.server.modules.file.service.IUserFileService;
-import com.xx.pan.server.modules.user.constants.USerConstants;
+import com.xx.pan.server.modules.user.constants.UserConstants;
 import com.xx.pan.server.modules.user.context.UserLoginContext;
 import com.xx.pan.server.modules.user.context.UserRegisterContext;
 import com.xx.pan.server.modules.user.converter.UserConverter;
@@ -85,7 +86,7 @@ public class UserServiceImpl extends ServiceImpl<RPanUserMapper, RPanUser> imple
     public void exit(Long userId) {
         try {
             Cache cache = cacheManager.getCache(CacheConstants.CACHE_NAME);
-            cache.evict(USerConstants.USER_LOGIN_PREFIX + userId);
+            cache.evict(UserModuleConstants.USER_LOGIN_PREFIX + userId);
         } catch (Exception e) {
             throw new ServiceException("退出失败");
         }
@@ -102,16 +103,16 @@ public class UserServiceImpl extends ServiceImpl<RPanUserMapper, RPanUser> imple
         String accessToken = JwtBuilder.generateToken(
                 JwtConfig.builder()
                         .subject(userLoginContext.getUsername())
-                        .claimKey(USerConstants.LOGIN_USER_ID)
+                        .claimKey(UserModuleConstants.LOGIN_USER_ID)
                         .claimValue(entity.getUserId())
-                        .expire(USerConstants.ONE_DAY_LONG) // 24小时
+                        .expire(UserModuleConstants.ONE_DAY_LONG) // 24小时
                         .build()
         );;
         UserBean userBean = new UserBean();
         userBean.setUserId(entity.getUserId())
                 .setToken(userLoginContext.getAccessToken());
         Cache cache = cacheManager.getCache(CacheConstants.CACHE_NAME);
-        cache.put(USerConstants.USER_LOGIN_PREFIX + entity.getUserId(), userBean);
+        cache.put(UserModuleConstants.USER_LOGIN_PREFIX + entity.getUserId(), userBean);
         userLoginContext.setAccessToken(accessToken);
     }
 
