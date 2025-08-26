@@ -7,14 +7,14 @@ import com.xx.core.rest.R;
 import com.xx.core.utils.excel.ExcelUtils;
 import com.xx.core.utils.excel.config.ExcelExportConfig;
 import com.xx.core.utils.security.IdUtil;
+import com.xx.pan.server.common.annotation.LoginIgnore;
 import com.xx.pan.server.modules.user.context.UserLoginContext;
 import com.xx.pan.server.modules.user.context.UserRegisterContext;
 import com.xx.pan.server.modules.user.converter.UserConverter;
-import com.xx.pan.server.modules.user.entity.RPanUser;
 import com.xx.pan.server.modules.user.po.UserLoginPo;
 import com.xx.pan.server.modules.user.po.UserRegisterPo;
 import com.xx.pan.server.modules.user.service.IUserService;
-import com.xx.web.common.BaseController;
+import com.xx.web.common.UserContextHolder;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.responses.ApiResponse;
 import io.swagger.v3.oas.annotations.responses.ApiResponses;
@@ -35,10 +35,10 @@ import java.util.List;
  * @Date 2025/8/12 23:12
  */
 @RestController
-@RequestMapping
+@RequestMapping("/admin")
 @Tag(name = "用户管理", description = "用户管理用hi")
 @Slf4j
-public class UserController extends BaseController {
+public class UserController{
 
     @Autowired
     @Qualifier("UserService")
@@ -55,6 +55,7 @@ public class UserController extends BaseController {
             @ApiResponse(responseCode = "404", description = "用户不存在"),
             @ApiResponse(responseCode = "500", description = "服务器内部错误")
     })
+    @LoginIgnore
     public R register(@Validated @RequestBody UserRegisterPo po) throws ServiceException {
         UserRegisterContext userRegisterContext = userConverter.UserRegisterPo2Context(po);
         Long userId = iUserService.register(userRegisterContext);
@@ -64,6 +65,7 @@ public class UserController extends BaseController {
     @PostMapping("/login")
     @Operation(summary = "用户登录接口", description = "该几口提供用户登录功能，成功登录之后会返回accessToken提后后续服务使用")
 //    @ApiResponses()
+    @LoginIgnore
     public R login(@Validated @RequestBody UserLoginPo po) throws ServiceException {
         UserLoginContext userLoginContext = userConverter.userLoginPo2UserLoginContext(po);
         String accessToken = iUserService.login(userLoginContext);
@@ -73,7 +75,7 @@ public class UserController extends BaseController {
     @PostMapping("/exit")
     @Operation(summary = "用户登出")
     public R exit() throws ServiceException {
-        Long userId = this.getUserId();
+        Long userId = UserContextHolder.getUserId();
         iUserService.exit(userId);
         return R.data("退出登录成功");
     }

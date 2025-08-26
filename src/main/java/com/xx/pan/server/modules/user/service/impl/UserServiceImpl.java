@@ -23,6 +23,7 @@ import com.xx.web.common.UserBean;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.cache.Cache;
 import org.springframework.cache.CacheManager;
+import org.springframework.dao.DuplicateKeyException;
 import org.springframework.stereotype.Service;
 
 import java.util.Date;
@@ -72,12 +73,13 @@ public class UserServiceImpl extends ServiceImpl<RPanUserMapper, RPanUser> imple
     @Override
     public String login(UserLoginContext userLoginContext) {
         checkLoginInfo(userLoginContext);
-        generateAndSaveAccessToken(userLoginContext);
+        generateAndSaveAccessTokenAndSaveUserBean(userLoginContext);
         return userLoginContext.getAccessToken();
     }
 
     /**
      * 用户推出登录缓存
+     *
      * @param userId
      * @return
      */
@@ -86,6 +88,7 @@ public class UserServiceImpl extends ServiceImpl<RPanUserMapper, RPanUser> imple
     public void exit(Long userId) {
         try {
             Cache cache = cacheManager.getCache(CacheConstants.CACHE_NAME);
+            cache.evict(UserModuleConstants.USER_LOGIN_JWT_PREFIX + userId);
             cache.evict(UserModuleConstants.USER_LOGIN_PREFIX + userId);
         } catch (Exception e) {
             throw new ServiceException("退出失败");
@@ -95,25 +98,26 @@ public class UserServiceImpl extends ServiceImpl<RPanUserMapper, RPanUser> imple
 
     /**
      * 生成并保护登陆后凭证
+     *
      * @param userLoginContext
      */
 
-    private void generateAndSaveAccessToken(UserLoginContext userLoginContext) {
+    private void generateAndSaveAccessTokenAndSaveUserBean(UserLoginContext userLoginContext) {
         RPanUser entity = userLoginContext.getEntity();
         String accessToken = JwtBuilder.generateToken(
                 JwtConfig.builder()
                         .subject(userLoginContext.getUsername())
-                        .claimKey(UserModuleConstants.LOGIN_USER_ID)
-                        .claimValue(entity.getUserId())
+                        .value(entity.getUserId())
                         .expire(UserModuleConstants.ONE_DAY_LONG) // 24小时
                         .build()
-        );;
-        UserBean userBean = new UserBean();
-        userBean.setUserId(entity.getUserId())
-                .setToken(userLoginContext.getAccessToken());
-        Cache cache = cacheManager.getCache(CacheConstants.CACHE_NAME);
-        cache.put(UserModuleConstants.USER_LOGIN_PREFIX + entity.getUserId(), userBean);
+        );
         userLoginContext.setAccessToken(accessToken);
+        Cache cache = cacheManager.getCache(CacheConstants.CACHE_NAME);
+        cache.put(UserModuleConstants.USER_LOGIN_JWT_PREFIX + entity.getUserId(), accessToken);
+        UserBean userBean = new UserBean();
+        userBean.setUserId(entity.getUserId());
+        userBean.setAccessToken(accessToken);
+        cache.put(UserModuleConstants.USER_LOGIN_PREFIX+ entity.getUserId(), userBean);
     }
 
     /**
@@ -175,7 +179,7 @@ public class UserServiceImpl extends ServiceImpl<RPanUserMapper, RPanUser> imple
                 if (!save(entity)) {
                     throw new ServiceException("用户注册失败");
                 }
-            } catch (ServiceException e) {
+            } catch (DuplicateKeyException e) {
                 throw new ServiceException("用户名已存在");
             }
         }

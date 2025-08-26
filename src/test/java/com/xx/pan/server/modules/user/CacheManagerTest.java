@@ -13,6 +13,8 @@ import com.xx.pan.server.modules.user.service.RPanTestService;
 import lombok.extern.slf4j.Slf4j;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.cache.Cache;
@@ -338,9 +340,10 @@ public class CacheManagerTest {
             return "success";
         });
     }
-
+    private static final Logger SQL_LOGGER = LoggerFactory.getLogger("SQL_LOGGER");
     @Test
     public void test7() {
+//        SQL_LOGGER.info("==SQL_LOGGER:test7:测试调用==");
         String execute = transactionTemplate.execute(status -> {
             try {
                 // 第一个操作
@@ -349,7 +352,8 @@ public class CacheManagerTest {
                 rPanTestService.addMoney(zhangsan, 100);
                 redisTemplate.opsForValue().set("test_key", "test_value");
                 Object cacheValue = redisTemplate.opsForValue().get("test_key");
-                log.info("基本缓存操作: {}", cacheValue);
+//                SQL_LOGGER.info("==SQL_LOGGER:test7:第一个操作==");
+//                log.info("基本缓存操作: {}", cacheValue);
                 // 创建保存点
                 Object savepoint = status.createSavepoint(); //设置回滚节点
                 try {
@@ -357,12 +361,14 @@ public class CacheManagerTest {
                     RPanTest lisi = new RPanTest();
                     lisi.setId(4L);
                     rPanTestService.reduceMoney(lisi, 100);
+                    SQL_LOGGER.info("==SQL_LOGGER:test7:第二个操作==");
                 } catch (Exception e) {
                     // 第二个操作失败，回滚到保存点
                     status.rollbackToSavepoint(savepoint); //回滚到指定节点
                     throw e; // 重新抛出异常以确保事务标记为回滚
                 } finally {
                     // 释放保存点
+//                    SQL_LOGGER.info("==SQL_LOGGER:test7:finally操作==");
                     status.releaseSavepoint(savepoint); //释放节点
                 }
                 return "success";
@@ -371,7 +377,7 @@ public class CacheManagerTest {
                 return "failed: " + e.getMessage();
             }
         });
-        System.out.println("执行结果: " + execute);
+//        SQL_LOGGER.info("==SQL_LOGGER调用:test7:结束了==");
     }
 
 }

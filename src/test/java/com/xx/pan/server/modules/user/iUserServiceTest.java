@@ -19,6 +19,7 @@ import lombok.extern.slf4j.Slf4j;
 import org.apache.commons.lang3.ObjectUtils;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
@@ -48,7 +49,7 @@ import java.util.Objects;
  */
 @RunWith(SpringJUnit4ClassRunner.class)
 @SpringBootTest(classes = RPanServerLauncher.class)
-@Transactional
+
 @Slf4j
 //@ActiveProfiles("test")
 public class iUserServiceTest {
@@ -63,20 +64,23 @@ public class iUserServiceTest {
     //JTA的标准,需要JTA时候使用
 //    @Autowired
 //    private TransactionManager transactionManager;
+    private static final Logger SQL_LOGGER =LoggerFactory.getLogger("SQL_LOGGER");
 
     @Test
+    @Transactional
     public void testCacheManager() {
         Cache cache = cacheManager.getCache(CacheConstants.CACHE_NAME);
         TransactionStatus status = transactionManager.getTransaction(new DefaultTransactionDefinition());
         cache.put("name", "value");
         transactionManager.commit(status);  // 手动提交事务
         String value = cache.get("name", String.class);
-        System.out.println("事务未提交:"+value);  // 能正常输出
+        System.out.println("事务未提交:" + value);  // 能正常输出
 //        transactionManager.rollback(status);
     }
 
 
     @Test
+    @Transactional
     public void testRedisTemplate() {
         redisTemplate.opsForValue().set("name2", "value2");
         Object o = redisTemplate.opsForValue().get("name");
@@ -87,14 +91,12 @@ public class iUserServiceTest {
     IUserFileService iUserFileService;
     @Autowired
     IUserService iUserService;
-    @Autowired
-    UserBean userBean;
 
     private static final String USER_NAME = "imooc";
     private static final String PASSWORD = "12345678";
 
     @Test
-//    @Transactional
+    @Transactional
     public void testRegisterUser() throws ServiceException {
         UserRegisterContext context = getUserRegisterContext();
         Long register = iUserService.register(context);
@@ -118,6 +120,7 @@ public class iUserServiceTest {
     /*****private****/
 //    @Test(expected = ServiceException.class)
     @Test
+    @Transactional
     public void loginSuccess() {
         UserRegisterContext context = getUserRegisterContext();
         Long register = iUserService.register(context);
@@ -139,6 +142,7 @@ public class iUserServiceTest {
      * 测试登录失败，用户名不正确
      */
     @Test
+    @Transactional
     public void wrongUsername() {
         UserRegisterContext context = getUserRegisterContext();
         Long register = iUserService.register(context);
@@ -152,6 +156,7 @@ public class iUserServiceTest {
     /**
      * 密码不正确
      */
+    @Transactional
     @Test
     public void wrongPassword() {
         UserRegisterContext context = getUserRegisterContext();
@@ -168,15 +173,18 @@ public class iUserServiceTest {
      */
     @Test
     public void exit() {
-        UserRegisterContext context = getUserRegisterContext();
-        Long register = iUserService.register(context);
-        Assert.isTrue(register.longValue() > 0L);
+//        UserRegisterContext context = getUserRegisterContext();
+//        Long register = iUserService.register(context);
+//        Assert.isTrue(register.longValue() > 0L);
         UserLoginContext userLoginContext = createUserLoginContext();
         String accessToken = iUserService.login(userLoginContext);
         Assert.isTrue(StrUtil.isNotBlank(accessToken));
-        Long userId = context.getEntity().getUserId();
+        Long userId = userLoginContext.getEntity().getUserId();
         UserBean userBeanObj = userBean.getUserBeanByAccessToken(userId + "");
-        Assert.isTrue(!Objects.isNull(userBeanObj) && ObjectUtils.anyNull(userBeanObj.getUserId(), userBeanObj.getToken()));
+        boolean b = ObjectUtils.allNotNull(userBeanObj.getUserId(), userBeanObj.getToken());
+        boolean b1 = !Objects.isNull(userBeanObj);
+        Assert.isTrue(b & b1);
+        iUserService.exit(userId);
     }
 
 }

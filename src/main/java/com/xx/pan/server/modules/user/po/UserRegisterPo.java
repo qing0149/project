@@ -17,7 +17,7 @@ import java.io.Serializable;
 public class UserRegisterPo implements Serializable {
     @Schema(description = "用户名称", required = true)
     @NotBlank
-    @Pattern(regexp = "^[0-9A-Za-z]{6,16}$")
+    @Pattern(regexp = "^[0-9A-Za-z]{6,16}$",message = "用户名格式不对")
     private String username;
     @Schema(description = "密码")
     @NotBlank
